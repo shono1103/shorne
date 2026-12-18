@@ -1,0 +1,649 @@
+** Drc report for corne-cherry.kicad_pcb **
+** Created on 2026-12-18T17:45:20 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 69 DRC violations **
+[footprint_type_mismatch]: フットプリントのコンポーネントタイプとフットプリントのパッドが一致しない (期待値は 'Through hole'; 現状 'SMD')
+    Local override; error
+    @(4.2675 mm, 34.6463 mm): フットプリント rJ2
+[footprint_type_mismatch]: フットプリントのコンポーネントタイプとフットプリントのパッドが一致しない (期待値は 'Through hole'; 現状 'SMD')
+    Local override; error
+    @(12.2875 mm, -15.9637 mm): フットプリント rJ1
+[footprint_type_mismatch]: フットプリントのコンポーネントタイプとフットプリントのパッドが一致しない (期待値は 'Through hole'; 現状 'SMD')
+    Local override; error
+    @(-12.2875 mm, -15.9637 mm): フットプリント J1
+[footprint_type_mismatch]: フットプリントのコンポーネントタイプとフットプリントのパッドが一致しない (期待値は 'Through hole'; 現状 'SMD')
+    Local override; error
+    @(-4.2675 mm, 34.6463 mm): フットプリント J2
+[lib_footprint_issues]: フットプリントライブラリ 'kbd_local' は現在の設定では有効化されていません
+    Local override; warning
+    @(-128.5875 mm, 41.1812 mm): フットプリント BT3
+[lib_footprint_issues]: フットプリントライブラリ 'kbd_local' は現在の設定では有効化されていません
+    Local override; warning
+    @(90.4875 mm, 38.9813 mm): フットプリント G***
+[lib_footprint_issues]: フットプリントライブラリ 'kbd_local' は現在の設定では有効化されていません
+    Local override; warning
+    @(-52.3875 mm, -22.1313 mm): フットプリント BT2
+[lib_footprint_issues]: フットプリントライブラリ 'kbd_local' は現在の設定では有効化されていません
+    Local override; warning
+    @(52.3875 mm, -22.1313 mm): フットプリント rBT2
+[lib_footprint_issues]: フットプリントライブラリ 'kbd_local' は現在の設定では有効化されていません
+    Local override; warning
+    @(14.2875 mm, 28.8463 mm): フットプリント rJ3
+[lib_footprint_issues]: フットプリントライブラリ 'kbd_local' は現在の設定では有効化されていません
+    Local override; warning
+    @(-109.5375 mm, 41.1812 mm): フットプリント BT4
+[lib_footprint_issues]: フットプリントライブラリ 'kbd_local' は現在の設定では有効化されていません
+    Local override; warning
+    @(90.4875 mm, -22.1313 mm): フットプリント rBT1
+[lib_footprint_issues]: フットプリントライブラリ 'kbd_local' は現在の設定では有効化されていません
+    Local override; warning
+    @(128.5875 mm, 41.1812 mm): フットプリント rBT3
+[lib_footprint_issues]: フットプリントライブラリ 'kbd_local' は現在の設定では有効化されていません
+    Local override; warning
+    @(-90.4875 mm, 38.9813 mm): フットプリント G***
+[lib_footprint_issues]: フットプリントライブラリ 'kbd_local' は現在の設定では有効化されていません
+    Local override; warning
+    @(109.5375 mm, 41.1812 mm): フットプリント rBT4
+[lib_footprint_issues]: フットプリントライブラリ 'kbd_local' は現在の設定では有効化されていません
+    Local override; warning
+    @(-90.4875 mm, -22.1313 mm): フットプリント BT1
+[lib_footprint_issues]: フットプリントライブラリ 'kbd_local' は現在の設定では有効化されていません
+    Local override; warning
+    @(-14.2875 mm, 28.8463 mm): フットプリント J3
+[lib_footprint_issues]: 現在の構成にはフットプリント ライブラリ 'kbd' が含まれていません
+    Local override; warning
+    @(-33.3375 mm, -9.5250 mm): フットプリント SW4
+[lib_footprint_issues]: 現在の構成にはフットプリント ライブラリ 'kbd' が含まれていません
+    Local override; warning
+    @(109.5375 mm, 11.9062 mm): フットプリント rSW17
+[lib_footprint_issues]: 現在の構成にはフットプリント ライブラリ 'kbd' が含まれていません
+    Local override; warning
+    @(90.4875 mm, 26.1938 mm): フットプリント rSW15
+[lib_footprint_issues]: フットプリントライブラリ 'kbd_local' は現在の設定では有効化されていません
+    Local override; warning
+    @(4.2675 mm, 34.6463 mm): フットプリント rJ2
+[lib_footprint_issues]: 現在の構成にはフットプリント ライブラリ 'kbd' が含まれていません
+    Local override; warning
+    @(61.9125 mm, 47.6250 mm): フットプリント rSW9
+[lib_footprint_issues]: 現在の構成にはフットプリント ライブラリ 'kbd' が含まれていません
+    Local override; warning
+    @(-61.9125 mm, 47.6250 mm): フットプリント SW9
+[lib_footprint_issues]: 現在の構成にはフットプリント ライブラリ 'kbd' が含まれていません
+    Local override; warning
+    @(-52.3875 mm, -11.9062 mm): フットプリント SW5
+[lib_footprint_issues]: 現在の構成にはフットプリント ライブラリ 'kbd' が含まれていません
+    Local override; warning
+    @(71.4375 mm, 23.8125 mm): フットプリント rSW10
+[lib_footprint_issues]: フットプリントライブラリ 'kbd_local' は現在の設定では有効化されていません
+    Local override; warning
+    @(-89.0775 mm, 35.7250 mm): フットプリント SMDSW2
+[lib_footprint_issues]: フットプリントライブラリ 'kbd_local' は現在の設定では有効化されていません
+    Local override; warning
+    @(12.2875 mm, -15.9637 mm): フットプリント rJ1
+[lib_footprint_issues]: 現在の構成にはフットプリント ライブラリ 'kbd' が含まれていません
+    Local override; warning
+    @(71.4375 mm, 4.7625 mm): フットプリント rSW11
+[lib_footprint_issues]: 現在の構成にはフットプリント ライブラリ 'kbd' が含まれていません
+    Local override; warning
+    @(109.5375 mm, 30.9563 mm): フットプリント rSW16
+[lib_footprint_issues]: 現在の構成にはフットプリント ライブラリ 'kbd' が含まれていません
+    Local override; warning
+    @(-90.4875 mm, -11.9062 mm): フットプリント SW13
+[lib_footprint_issues]: 現在の構成にはフットプリント ライブラリ 'kbd' が含まれていません
+    Local override; warning
+    @(-71.4375 mm, 4.7625 mm): フットプリント SW11
+[lib_footprint_issues]: 現在の構成にはフットプリント ライブラリ 'kbd' が含まれていません
+    Local override; warning
+    @(-90.4875 mm, 7.1437 mm): フットプリント SW14
+[lib_footprint_issues]: 現在の構成にはフットプリント ライブラリ 'kbd' が含まれていません
+    Local override; warning
+    @(109.5375 mm, -7.1437 mm): フットプリント rSW18
+[lib_footprint_issues]: 現在の構成にはフットプリント ライブラリ 'kbd' が含まれていません
+    Local override; warning
+    @(128.5875 mm, -7.1437 mm): フットプリント rSW19
+[lib_footprint_issues]: 現在の構成にはフットプリント ライブラリ 'kbd' が含まれていません
+    Local override; warning
+    @(-41.0980 mm, 49.8017 mm): フットプリント SW8
+[lib_footprint_issues]: 現在の構成にはフットプリント ライブラリ 'kbd' が含まれていません
+    Local override; warning
+    @(33.3375 mm, -9.5250 mm): フットプリント rSW4
+[lib_footprint_issues]: 現在の構成にはフットプリント ライブラリ 'kbd' が含まれていません
+    Local override; warning
+    @(-71.4375 mm, -14.2875 mm): フットプリント SW12
+[lib_footprint_issues]: 現在の構成にはフットプリント ライブラリ 'kbd' が含まれていません
+    Local override; warning
+    @(52.3875 mm, 7.1437 mm): フットプリント rSW6
+[lib_footprint_issues]: フットプリントライブラリ 'kbd_local' は現在の設定では有効化されていません
+    Local override; warning
+    @(93.9925 mm, 35.7250 mm): フットプリント rSMDSW2
+[lib_footprint_issues]: 現在の構成にはフットプリント ライブラリ 'kbd' が含まれていません
+    Local override; warning
+    @(-109.5375 mm, 11.9062 mm): フットプリント SW17
+[lib_footprint_issues]: 現在の構成にはフットプリント ライブラリ 'kbd' が含まれていません
+    Local override; warning
+    @(-128.5875 mm, 30.9563 mm): フットプリント SW21
+[lib_footprint_issues]: 現在の構成にはフットプリント ライブラリ 'kbd' が含まれていません
+    Local override; warning
+    @(33.3375 mm, 9.5250 mm): フットプリント rSW3
+[lib_footprint_issues]: 現在の構成にはフットプリント ライブラリ 'kbd' が含まれていません
+    Local override; warning
+    @(19.2561 mm, 51.8827 mm): フットプリント rSW1
+[lib_footprint_issues]: 現在の構成にはフットプリント ライブラリ 'kbd' が含まれていません
+    Local override; warning
+    @(-52.3875 mm, 26.1938 mm): フットプリント SW7
+[lib_footprint_issues]: フットプリントライブラリ 'kbd_local' は現在の設定では有効化されていません
+    Local override; warning
+    @(-93.0875 mm, 35.7250 mm): フットプリント SMDSW1
+[lib_footprint_issues]: フットプリント 'SOIC-8_5.23x5.23mm_P1.27mm' がライブラリ'Package_SO'に見つかりません
+    Local override; warning
+    @(-62.6675 mm, 33.2150 mm): フットプリント U4
+[lib_footprint_issues]: 現在の構成にはフットプリント ライブラリ 'kbd' が含まれていません
+    Local override; warning
+    @(90.4875 mm, -11.9062 mm): フットプリント rSW13
+[lib_footprint_issues]: フットプリント 'SOIC-8_5.23x5.23mm_P1.27mm' がライブラリ'Package_SO'に見つかりません
+    Local override; warning
+    @(81.8725 mm, 30.1350 mm): フットプリント rU4
+[lib_footprint_issues]: 現在の構成にはフットプリント ライブラリ 'kbd' が含まれていません
+    Local override; warning
+    @(33.3375 mm, 28.5750 mm): フットプリント rSW2
+[lib_footprint_issues]: 現在の構成にはフットプリント ライブラリ 'kbd' が含まれていません
+    Local override; warning
+    @(41.0980 mm, 49.8017 mm): フットプリント rSW8
+[lib_footprint_issues]: フットプリントライブラリ 'kbd_local' は現在の設定では有効化されていません
+    Local override; warning
+    @(89.8625 mm, 35.7250 mm): フットプリント rSMDSW1
+[lib_footprint_issues]: 現在の構成にはフットプリント ライブラリ 'kbd' が含まれていません
+    Local override; warning
+    @(-71.4375 mm, 23.8125 mm): フットプリント SW10
+[lib_footprint_issues]: 現在の構成にはフットプリント ライブラリ 'kbd' が含まれていません
+    Local override; warning
+    @(128.5875 mm, 30.9563 mm): フットプリント rSW21
+[lib_footprint_issues]: 現在の構成にはフットプリント ライブラリ 'kbd' が含まれていません
+    Local override; warning
+    @(-90.4875 mm, 26.1938 mm): フットプリント SW15
+[lib_footprint_issues]: 現在の構成にはフットプリント ライブラリ 'kbd' が含まれていません
+    Local override; warning
+    @(-128.5875 mm, -7.1437 mm): フットプリント SW19
+[lib_footprint_issues]: 現在の構成にはフットプリント ライブラリ 'kbd' が含まれていません
+    Local override; warning
+    @(71.4375 mm, -14.2875 mm): フットプリント rSW12
+[lib_footprint_issues]: 現在の構成にはフットプリント ライブラリ 'kbd' が含まれていません
+    Local override; warning
+    @(-128.5875 mm, 11.9062 mm): フットプリント SW20
+[lib_footprint_issues]: 現在の構成にはフットプリント ライブラリ 'kbd' が含まれていません
+    Local override; warning
+    @(-109.5375 mm, -7.1437 mm): フットプリント SW18
+[lib_footprint_issues]: 現在の構成にはフットプリント ライブラリ 'kbd' が含まれていません
+    Local override; warning
+    @(128.5875 mm, 11.9062 mm): フットプリント rSW20
+[lib_footprint_issues]: フットプリントライブラリ 'kbd_local' は現在の設定では有効化されていません
+    Local override; warning
+    @(-12.2875 mm, -15.9637 mm): フットプリント J1
+[lib_footprint_issues]: 現在の構成にはフットプリント ライブラリ 'kbd' が含まれていません
+    Local override; warning
+    @(90.4875 mm, 7.1437 mm): フットプリント rSW14
+[lib_footprint_issues]: 現在の構成にはフットプリント ライブラリ 'kbd' が含まれていません
+    Local override; warning
+    @(-109.5375 mm, 30.9563 mm): フットプリント SW16
+[lib_footprint_issues]: 現在の構成にはフットプリント ライブラリ 'kbd' が含まれていません
+    Local override; warning
+    @(-19.2561 mm, 51.8827 mm): フットプリント SW1
+[lib_footprint_issues]: 現在の構成にはフットプリント ライブラリ 'kbd' が含まれていません
+    Local override; warning
+    @(52.3875 mm, -11.9062 mm): フットプリント rSW5
+[lib_footprint_issues]: 現在の構成にはフットプリント ライブラリ 'kbd' が含まれていません
+    Local override; warning
+    @(-33.3375 mm, 28.5750 mm): フットプリント SW2
+[lib_footprint_issues]: 現在の構成にはフットプリント ライブラリ 'kbd' が含まれていません
+    Local override; warning
+    @(-52.3875 mm, 7.1437 mm): フットプリント SW6
+[lib_footprint_issues]: 現在の構成にはフットプリント ライブラリ 'kbd' が含まれていません
+    Local override; warning
+    @(-33.3375 mm, 9.5250 mm): フットプリント SW3
+[lib_footprint_issues]: フットプリントライブラリ 'kbd_local' は現在の設定では有効化されていません
+    Local override; warning
+    @(-4.2675 mm, 34.6463 mm): フットプリント J2
+[lib_footprint_issues]: 現在の構成にはフットプリント ライブラリ 'kbd' が含まれていません
+    Local override; warning
+    @(52.3875 mm, 26.1938 mm): フットプリント rSW7
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(-1.7525 mm, 29.6725 mm): 基板上のテキスト 'Edge of body' ( B.Fab 上)
+
+** Found 0 unconnected pads **
+
+** Found 139 Footprint errors **
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(-90.4875 mm, 38.9813 mm): フットプリント G***
+    @(90.4875 mm, 38.9813 mm): フットプリント G***
+[footprint_symbol_mismatch]: フットプリントの属性がシンボルと一致しない: '部品表(BOM)から除外' の設定が異なります
+    Local override; warning
+    @(-90.4875 mm, -22.1313 mm): フットプリント BT1
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Mounting Hole without connection', 回路図: '')
+    Local override; warning
+    @(-90.4875 mm, -22.1313 mm): フットプリント BT1
+[footprint_symbol_mismatch]: フットプリントの属性がシンボルと一致しない: '部品表(BOM)から除外' の設定が異なります
+    Local override; warning
+    @(-52.3875 mm, -22.1313 mm): フットプリント BT2
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Mounting Hole without connection', 回路図: '')
+    Local override; warning
+    @(-52.3875 mm, -22.1313 mm): フットプリント BT2
+[footprint_symbol_mismatch]: フットプリントの属性がシンボルと一致しない: '部品表(BOM)から除外' の設定が異なります
+    Local override; warning
+    @(-128.5875 mm, 41.1812 mm): フットプリント BT3
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Mounting Hole without connection', 回路図: '')
+    Local override; warning
+    @(-128.5875 mm, 41.1812 mm): フットプリント BT3
+[footprint_symbol_mismatch]: フットプリントの属性がシンボルと一致しない: '部品表(BOM)から除外' の設定が異なります
+    Local override; warning
+    @(-109.5375 mm, 41.1812 mm): フットプリント BT4
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Mounting Hole without connection', 回路図: '')
+    Local override; warning
+    @(-109.5375 mm, 41.1812 mm): フットプリント BT4
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Unpolarized capacitor, small symbol', 回路図: '')
+    Local override; warning
+    @(-72.5775 mm, 49.2450 mm): フットプリント C1
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Unpolarized capacitor, small symbol', 回路図: '')
+    Local override; warning
+    @(-74.7375 mm, 49.2850 mm): フットプリント C2
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Unpolarized capacitor, small symbol', 回路図: '')
+    Local override; warning
+    @(-78.1125 mm, 43.4562 mm): フットプリント C3
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Unpolarized capacitor, small symbol', 回路図: '')
+    Local override; warning
+    @(-74.6425 mm, 31.5162 mm): フットプリント C4
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Unpolarized capacitor, small symbol', 回路図: '')
+    Local override; warning
+    @(-78.8575 mm, 31.5063 mm): フットプリント C5
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Unpolarized capacitor, small symbol', 回路図: '')
+    Local override; warning
+    @(-39.9175 mm, 40.7550 mm): フットプリント C6
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Unpolarized capacitor, small symbol', 回路図: '')
+    Local override; warning
+    @(-76.9625 mm, 43.4562 mm): フットプリント C7
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Unpolarized capacitor, small symbol', 回路図: '')
+    Local override; warning
+    @(-79.8975 mm, 31.5063 mm): フットプリント C8
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Unpolarized capacitor, small symbol', 回路図: '')
+    Local override; warning
+    @(-67.0475 mm, 40.1750 mm): フットプリント C9
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Unpolarized capacitor, small symbol', 回路図: '')
+    Local override; warning
+    @(-84.6075 mm, 37.5350 mm): フットプリント C10
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Unpolarized capacitor, small symbol', 回路図: '')
+    Local override; warning
+    @(-54.8575 mm, 37.9950 mm): フットプリント C11
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Unpolarized capacitor, small symbol', 回路図: '')
+    Local override; warning
+    @(-80.3575 mm, 34.1750 mm): フットプリント C12
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Unpolarized capacitor, small symbol', 回路図: '')
+    Local override; warning
+    @(-80.3575 mm, 33.1050 mm): フットプリント C13
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Unpolarized capacitor, small symbol', 回路図: '')
+    Local override; warning
+    @(-69.2875 mm, 34.3800 mm): フットプリント C14
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Unpolarized capacitor, small symbol', 回路図: '')
+    Local override; warning
+    @(-75.6675 mm, 31.5162 mm): フットプリント C15
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Unpolarized capacitor, small symbol', 回路図: '')
+    Local override; warning
+    @(-59.4475 mm, 36.6750 mm): フットプリント C16
+[footprint_symbol_field_mismatch]: フィールド 'Datasheet' が異なります(プリント基板図: '', 回路図: 'https://www.usb.org/sites/default/files/documents/usb_type-c.zip')
+    Local override; warning
+    @(-12.2875 mm, -15.9637 mm): フットプリント J1
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Audio Jack, 3 Poles (Stereo / TRS)', 回路図: '')
+    Local override; warning
+    @(-4.2675 mm, 34.6463 mm): フットプリント J2
+[footprint_symbol_mismatch]: フットプリントの属性がシンボルと一致しない: '部品表(BOM)から除外' の設定が異なります
+    Local override; warning
+    @(-14.2875 mm, 28.8463 mm): フットプリント J3
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)', 回路図: '')
+    Local override; warning
+    @(-14.2875 mm, 28.8463 mm): フットプリント J3
+[footprint_symbol_mismatch]: フットプリントの属性がシンボルと一致しない: '部品表(BOM)から除外' の設定が異なります
+    Local override; warning
+    @(-116.2375 mm, 33.7413 mm): フットプリント J4
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)', 回路図: '')
+    Local override; warning
+    @(-116.2375 mm, 33.7413 mm): フットプリント J4
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Resistor, small symbol', 回路図: '')
+    Local override; warning
+    @(-19.4175 mm, -15.3138 mm): フットプリント R1
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Resistor, small symbol', 回路図: '')
+    Local override; warning
+    @(-5.1275 mm, -15.2737 mm): フットプリント R2
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Resistor', 回路図: '')
+    Local override; warning
+    @(-75.1375 mm, 43.7450 mm): フットプリント R3
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Resistor, small symbol', 回路図: '')
+    Local override; warning
+    @(-76.7325 mm, 31.5263 mm): フットプリント R4
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Resistor, small symbol', 回路図: '')
+    Local override; warning
+    @(-77.7975 mm, 31.5263 mm): フットプリント R5
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Resistor', 回路図: '')
+    Local override; warning
+    @(-86.8175 mm, 37.5450 mm): フットプリント R6
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Resistor', 回路図: '')
+    Local override; warning
+    @(-85.7175 mm, 37.5450 mm): フットプリント R7
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Resistor, small symbol', 回路図: '')
+    Local override; warning
+    @(-22.8375 mm, -13.7788 mm): フットプリント R8
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Resistor, small symbol', 回路図: '')
+    Local override; warning
+    @(-22.8575 mm, -15.3287 mm): フットプリント R9
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(-93.0875 mm, 35.7250 mm): フットプリント SMDSW1
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(-89.0775 mm, 35.7250 mm): フットプリント SMDSW2
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(-19.2561 mm, 51.8827 mm): フットプリント SW1
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(-33.3375 mm, 28.5750 mm): フットプリント SW2
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(-33.3375 mm, 9.5250 mm): フットプリント SW3
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(-33.3375 mm, -9.5250 mm): フットプリント SW4
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(-52.3875 mm, -11.9062 mm): フットプリント SW5
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(-52.3875 mm, 7.1437 mm): フットプリント SW6
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(-52.3875 mm, 26.1938 mm): フットプリント SW7
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(-41.0980 mm, 49.8017 mm): フットプリント SW8
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(-61.9125 mm, 47.6250 mm): フットプリント SW9
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(-71.4375 mm, 23.8125 mm): フットプリント SW10
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(-71.4375 mm, 4.7625 mm): フットプリント SW11
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(-71.4375 mm, -14.2875 mm): フットプリント SW12
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(-90.4875 mm, -11.9062 mm): フットプリント SW13
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(-90.4875 mm, 7.1437 mm): フットプリント SW14
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(-90.4875 mm, 26.1938 mm): フットプリント SW15
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(-109.5375 mm, 30.9563 mm): フットプリント SW16
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(-109.5375 mm, 11.9062 mm): フットプリント SW17
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(-109.5375 mm, -7.1437 mm): フットプリント SW18
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(-128.5875 mm, -7.1437 mm): フットプリント SW19
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(-128.5875 mm, 11.9062 mm): フットプリント SW20
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(-128.5875 mm, 30.9563 mm): フットプリント SW21
+[footprint_symbol_field_mismatch]: フィールド 'Datasheet' が異なります(プリント基板図: '', 回路図: 'https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf')
+    Local override; warning
+    @(-74.6075 mm, 37.6399 mm): フットプリント U1
+[footprint_symbol_field_mismatch]: フィールド 'Datasheet' が異なります(プリント基板図: '', 回路図: 'http://www.onsemi.com/pub_link/Collateral/NCP1117-D.PDF')
+    Local override; warning
+    @(-49.8475 mm, 38.4800 mm): フットプリント U2
+[footprint_symbol_field_mismatch]: フィールド 'Datasheet' が異なります(プリント基板図: '', 回路図: 'http://www.ti.com/lit/ds/symlink/tpd2eusb30a.pdf')
+    Local override; warning
+    @(-22.6525 mm, -11.5100 mm): フットプリント U3
+[footprint_symbol_field_mismatch]: フィールド 'Datasheet' が異なります(プリント基板図: '', 回路図: 'http://www.winbond.com/resource-files/w25q128jv_dtr%20revc%2003272018%20plus.pdf')
+    Local override; warning
+    @(-62.6675 mm, 33.2150 mm): フットプリント U4
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Four pin crystal, GND on pins 2 and 4, small symbol', 回路図: '12MHz 18pF ±20ppm SMD3225-4P Crystals ROHS')
+    Local override; warning
+    @(-73.9375 mm, 46.2550 mm): フットプリント Y1
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'ESD Protection Diode, SOD-523', 回路図: '')
+    Local override; warning
+    @(-20.9675 mm, -14.5512 mm): フットプリント ZD1
+[footprint_symbol_mismatch]: フットプリントの属性がシンボルと一致しない: '部品表(BOM)から除外' の設定が異なります
+    Local override; warning
+    @(90.4875 mm, -22.1313 mm): フットプリント rBT1
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Mounting Hole without connection', 回路図: '')
+    Local override; warning
+    @(90.4875 mm, -22.1313 mm): フットプリント rBT1
+[footprint_symbol_mismatch]: フットプリントの属性がシンボルと一致しない: '部品表(BOM)から除外' の設定が異なります
+    Local override; warning
+    @(52.3875 mm, -22.1313 mm): フットプリント rBT2
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Mounting Hole without connection', 回路図: '')
+    Local override; warning
+    @(52.3875 mm, -22.1313 mm): フットプリント rBT2
+[footprint_symbol_mismatch]: フットプリントの属性がシンボルと一致しない: '部品表(BOM)から除外' の設定が異なります
+    Local override; warning
+    @(128.5875 mm, 41.1812 mm): フットプリント rBT3
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Mounting Hole without connection', 回路図: '')
+    Local override; warning
+    @(128.5875 mm, 41.1812 mm): フットプリント rBT3
+[footprint_symbol_mismatch]: フットプリントの属性がシンボルと一致しない: '部品表(BOM)から除外' の設定が異なります
+    Local override; warning
+    @(109.5375 mm, 41.1812 mm): フットプリント rBT4
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Mounting Hole without connection', 回路図: '')
+    Local override; warning
+    @(109.5375 mm, 41.1812 mm): フットプリント rBT4
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Unpolarized capacitor, small symbol', 回路図: '')
+    Local override; warning
+    @(74.6625 mm, 49.2850 mm): フットプリント rC1
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Unpolarized capacitor, small symbol', 回路図: '')
+    Local override; warning
+    @(72.5025 mm, 49.3250 mm): フットプリント rC2
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Unpolarized capacitor, small symbol', 回路図: '')
+    Local override; warning
+    @(70.0525 mm, 43.9650 mm): フットプリント rC3
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Unpolarized capacitor, small symbol', 回路図: '')
+    Local override; warning
+    @(74.5925 mm, 31.5450 mm): フットプリント rC4
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Unpolarized capacitor, small symbol', 回路図: '')
+    Local override; warning
+    @(70.3825 mm, 31.5450 mm): フットプリント rC5
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Unpolarized capacitor, small symbol', 回路図: '')
+    Local override; warning
+    @(46.1325 mm, 35.1550 mm): フットプリント rC6
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Unpolarized capacitor, small symbol', 回路図: '')
+    Local override; warning
+    @(71.1325 mm, 43.9650 mm): フットプリント rC7
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Unpolarized capacitor, small symbol', 回路図: '')
+    Local override; warning
+    @(69.3425 mm, 31.5450 mm): フットプリント rC8
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Unpolarized capacitor, small symbol', 回路図: '')
+    Local override; warning
+    @(84.5125 mm, 37.2788 mm): フットプリント rC9
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Unpolarized capacitor, small symbol', 回路図: '')
+    Local override; warning
+    @(66.4825 mm, 38.3787 mm): フットプリント rC10
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Unpolarized capacitor, small symbol', 回路図: '')
+    Local override; warning
+    @(56.7025 mm, 37.4550 mm): フットプリント rC11
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Unpolarized capacitor, small symbol', 回路図: '')
+    Local override; warning
+    @(68.8825 mm, 34.2050 mm): フットプリント rC12
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Unpolarized capacitor, small symbol', 回路図: '')
+    Local override; warning
+    @(68.8825 mm, 33.1050 mm): フットプリント rC13
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Unpolarized capacitor, small symbol', 回路図: '')
+    Local override; warning
+    @(79.8775 mm, 34.3162 mm): フットプリント rC14
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Unpolarized capacitor, small symbol', 回路図: '')
+    Local override; warning
+    @(73.5725 mm, 31.5450 mm): フットプリント rC15
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Unpolarized capacitor, small symbol', 回路図: '')
+    Local override; warning
+    @(85.6725 mm, 33.7750 mm): フットプリント rC16
+[footprint_symbol_field_mismatch]: フィールド 'Datasheet' が異なります(プリント基板図: '', 回路図: 'https://www.usb.org/sites/default/files/documents/usb_type-c.zip')
+    Local override; warning
+    @(12.2875 mm, -15.9637 mm): フットプリント rJ1
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Audio Jack, 3 Poles (Stereo / TRS)', 回路図: '')
+    Local override; warning
+    @(4.2675 mm, 34.6463 mm): フットプリント rJ2
+[footprint_symbol_mismatch]: フットプリントの属性がシンボルと一致しない: '部品表(BOM)から除外' の設定が異なります
+    Local override; warning
+    @(14.2875 mm, 28.8463 mm): フットプリント rJ3
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)', 回路図: '')
+    Local override; warning
+    @(14.2875 mm, 28.8463 mm): フットプリント rJ3
+[footprint_symbol_mismatch]: フットプリントの属性がシンボルと一致しない: '部品表(BOM)から除外' の設定が異なります
+    Local override; warning
+    @(116.2375 mm, 33.7413 mm): フットプリント rJ4
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)', 回路図: '')
+    Local override; warning
+    @(116.2375 mm, 33.7413 mm): フットプリント rJ4
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Resistor, small symbol', 回路図: '')
+    Local override; warning
+    @(5.1225 mm, -15.2750 mm): フットプリント rR1
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Resistor, small symbol', 回路図: '')
+    Local override; warning
+    @(19.4225 mm, -15.2950 mm): フットプリント rR2
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Resistor', 回路図: '')
+    Local override; warning
+    @(74.2075 mm, 43.3062 mm): フットプリント rR3
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Resistor, small symbol', 回路図: '')
+    Local override; warning
+    @(72.5125 mm, 31.5450 mm): フットプリント rR4
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Resistor, small symbol', 回路図: '')
+    Local override; warning
+    @(71.4425 mm, 31.5450 mm): フットプリント rR5
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Resistor', 回路図: '')
+    Local override; warning
+    @(86.7925 mm, 37.3188 mm): フットプリント rR6
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Resistor', 回路図: '')
+    Local override; warning
+    @(85.6325 mm, 37.2888 mm): フットプリント rR7
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Resistor, small symbol', 回路図: '')
+    Local override; warning
+    @(22.8625 mm, -13.8987 mm): フットプリント rR8
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Resistor, small symbol', 回路図: '')
+    Local override; warning
+    @(22.8325 mm, -15.4987 mm): フットプリント rR9
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(89.8625 mm, 35.7250 mm): フットプリント rSMDSW1
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(93.9925 mm, 35.7250 mm): フットプリント rSMDSW2
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(19.2561 mm, 51.8827 mm): フットプリント rSW1
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(33.3375 mm, 28.5750 mm): フットプリント rSW2
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(33.3375 mm, 9.5250 mm): フットプリント rSW3
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(33.3375 mm, -9.5250 mm): フットプリント rSW4
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(52.3875 mm, -11.9062 mm): フットプリント rSW5
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(52.3875 mm, 7.1437 mm): フットプリント rSW6
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(52.3875 mm, 26.1938 mm): フットプリント rSW7
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(41.0980 mm, 49.8017 mm): フットプリント rSW8
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(61.9125 mm, 47.6250 mm): フットプリント rSW9
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(71.4375 mm, 23.8125 mm): フットプリント rSW10
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(71.4375 mm, 4.7625 mm): フットプリント rSW11
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(71.4375 mm, -14.2875 mm): フットプリント rSW12
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(90.4875 mm, -11.9062 mm): フットプリント rSW13
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(90.4875 mm, 7.1437 mm): フットプリント rSW14
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(90.4875 mm, 26.1938 mm): フットプリント rSW15
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(109.5375 mm, 30.9563 mm): フットプリント rSW16
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(109.5375 mm, 11.9062 mm): フットプリント rSW17
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(109.5375 mm, -7.1437 mm): フットプリント rSW18
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(128.5875 mm, -7.1437 mm): フットプリント rSW19
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(128.5875 mm, 11.9062 mm): フットプリント rSW20
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(128.5875 mm, 30.9563 mm): フットプリント rSW21
+[footprint_symbol_field_mismatch]: フィールド 'Datasheet' が異なります(プリント基板図: '', 回路図: 'https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf')
+    Local override; warning
+    @(74.6075 mm, 37.6399 mm): フットプリント rU1
+[footprint_symbol_field_mismatch]: フィールド 'Datasheet' が異なります(プリント基板図: '', 回路図: 'http://www.onsemi.com/pub_link/Collateral/NCP1117-D.PDF')
+    Local override; warning
+    @(51.4125 mm, 36.9950 mm): フットプリント rU2
+[footprint_symbol_field_mismatch]: フィールド 'Datasheet' が異なります(プリント基板図: '', 回路図: 'http://www.ti.com/lit/ds/symlink/tpd2eusb30a.pdf')
+    Local override; warning
+    @(22.6525 mm, -11.5100 mm): フットプリント rU3
+[footprint_symbol_field_mismatch]: フィールド 'Datasheet' が異なります(プリント基板図: '', 回路図: 'http://www.winbond.com/resource-files/w25q128jv_dtr%20revc%2003272018%20plus.pdf')
+    Local override; warning
+    @(81.8725 mm, 30.1350 mm): フットプリント rU4
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Four pin crystal, GND on pins 2 and 4, small symbol', 回路図: '12MHz 18pF ±20ppm SMD3225-4P Crystals ROHS')
+    Local override; warning
+    @(74.3025 mm, 46.2650 mm): フットプリント rY1
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'ESD Protection Diode, SOD-523', 回路図: '')
+    Local override; warning
+    @(20.9425 mm, -14.7012 mm): フットプリント rZD1
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(90.4875 mm, 38.9813 mm): フットプリント G***
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(-90.4875 mm, 38.9813 mm): フットプリント G***
+
+** Ignored checks **
+    - Thermal relief connection to zone incomplete
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Silkscreen clipped by solder mask
+    - Text height out of range
+    - Text thickness out of range
+    - PTH inside courtyard
+    - NPTH inside courtyard
+    - Footprint doesn't match copy in library
+
+** End of Report **
