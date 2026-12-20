@@ -89,7 +89,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "power-blocks-1-battery-input.kicad_sch"
+		(property "Sheetfile" "1-battery-input/1-battery-input.kicad_sch"
 			(at 20.32 61.5446 0)
 			(effects
 				(font
@@ -140,7 +140,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "power-blocks-2-battery-boost.kicad_sch"
+		(property "Sheetfile" "2-battery-boost/2-battery-boost.kicad_sch"
 			(at 76.2 61.5446 0)
 			(effects
 				(font
@@ -201,7 +201,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "power-blocks-3-usb-input.kicad_sch"
+		(property "Sheetfile" "3-usb-input/3-usb-input.kicad_sch"
 			(at 20.32 132.6646 0)
 			(effects
 				(font
@@ -252,7 +252,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "power-blocks-4-usb-ldo.kicad_sch"
+		(property "Sheetfile" "4-usb-ldo/4-usb-ldo.kicad_sch"
 			(at 76.2 132.6646 0)
 			(effects
 				(font
@@ -313,7 +313,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "power-blocks-5-power-mux.kicad_sch"
+		(property "Sheetfile" "5-power-mux/5-power-mux.kicad_sch"
 			(at 142.24 86.9446 0)
 			(effects
 				(font
@@ -384,7 +384,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "power-blocks-6-load-switch-vbus.kicad_sch"
+		(property "Sheetfile" "6-load-switch-vbus/6-load-switch-vbus.kicad_sch"
 			(at 208.28 86.9446 0)
 			(effects
 				(font
@@ -465,7 +465,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "power-blocks-9-candidates.kicad_sch"
+		(property "Sheetfile" "9-candidates/9-candidates.kicad_sch"
 			(at 208.28 132.6646 0)
 			(effects
 				(font
