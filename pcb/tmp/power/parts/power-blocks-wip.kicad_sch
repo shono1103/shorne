@@ -32,7 +32,7 @@
 		)
 		(uuid "a731e7f3-1750-4c0a-ba48-26dcc2c70228")
 	)
-	(text "ブロック間のネットがインターフェース。各ブロックの中身は個別シートを参照。\n1・3 は未設計、6 のスライドスイッチは未設計、9 は未統合の比較候補。"
+	(text "ブロック間のネットがインターフェース。各ブロックの中身は個別シートを参照。\n1 は電池ホルダのみ、3 は USB コネクタと ESD 保護のみ、6 のスライドスイッチは未設計、9 は未統合の比較候補。"
 		(exclude_from_sim no)
 		(at 20.32 30.48 0)
 		(effects
@@ -213,6 +213,26 @@
 		(pin "USB_5V_TBD" output
 			(at 55.88 121.92 0)
 			(uuid "ebef3c60-d133-44e2-b37f-b4f62ebf09c4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_DP" bidirectional
+			(at 55.88 127 0)
+			(uuid "7e8c8850-2e60-452e-885c-6382334306f3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_DM" bidirectional
+			(at 55.88 129.54 0)
+			(uuid "26b2418f-069f-4356-b2e9-a9e237a00ed5")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -697,6 +717,57 @@
 			(justify left bottom)
 		)
 		(uuid "d5ba9398-12e8-462e-9eca-bb4915e3a84a")
+	)
+	(wire
+		(pts
+			(xy 55.88 127) (xy 58.42 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "745387ca-e468-467a-a65f-070487f58684")
+	)
+	(wire
+		(pts
+			(xy 55.88 129.54) (xy 58.42 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b7aad55-22aa-4294-8f68-26664f2a3acd")
+	)
+	(label "USB_DP"
+		(at 58.42 127 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cbd97942-99b6-45ad-878c-f508c73e72ea")
+	)
+	(label "USB_DM"
+		(at 58.42 129.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "922f6a28-9f2e-40e1-89f0-8eff3da8e1f7")
+	)
+	(text "USB_DP / USB_DM -> module D+ / D- (not connected)"
+		(exclude_from_sim no)
+		(at 20.32 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "82d24990-04cc-4e5b-9800-6c213ff2825b")
 	)
 	(sheet_instances
 		(path "/"

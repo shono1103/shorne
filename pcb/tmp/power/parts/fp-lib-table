@@ -1,4 +1,6 @@
 (fp_lib_table
 	(version 7)
 	(lib (name "WIP_Power") (type "KiCad") (uri "${KIPRJMOD}/../WIP_Power.pretty") (options "") (descr ""))
+	(lib (name "shorne_battery_wip") (type "KiCad") (uri "${KIPRJMOD}/../../../shorne_battery_wip.pretty") (options "") (descr ""))
+	(lib (name "kbd_local") (type "KiCad") (uri "${KIPRJMOD}/../../../common/kbd/kicad-footprints/kbd.pretty") (options "") (descr ""))
 )
