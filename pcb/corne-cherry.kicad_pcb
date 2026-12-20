@@ -1802,12 +1802,6 @@
 		(path "/089db7cd-2934-428b-a62a-55e0735649ba/0e74e9f9-5663-4b3b-af6e-fb3e164de70a")
 		(sheetname "/left/")
 		(sheetfile "left.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -1907,46 +1901,6 @@
 			(layer "F.CrtYd")
 			(uuid "cc59dbee-3808-44c1-ae41-69eacc32232f")
 		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end 1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "3f35f542-ffc2-4bfa-bd39-9bfeca0cf376")
-		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end -1.8 -3.2)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "1ec8cfa9-5d3f-466a-90c0-a12e4e38d389")
-		)
-		(fp_line
-			(start 1.8 -6.3)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "2c07e89c-f158-47f5-a992-cc7947d8f378")
-		)
-		(fp_line
-			(start -1.8 -3.2)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "d4e33a44-8658-4336-8b00-88d3d52513a6")
-		)
 		(pad "" np_thru_hole circle
 			(at -5.08 0 180)
 			(size 1.9 1.9)
@@ -2001,7 +1955,7 @@
 			(uuid "218581e9-696e-4a2e-b4bc-1b1ea792d73b")
 		)
 		(embedded_fonts no)
-		(model "/Users/foostan/go/src/github.com/foostan/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
+		(model "${KIPRJMOD}/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
 			(offset
 				(xyz 1.3 7.6 1.6)
 			)
@@ -2069,12 +2023,6 @@
 		(path "/50d96a5e-3d25-4129-9495-15388c76587f/533a36eb-7c0e-4b01-b105-4d73f1a504f9")
 		(sheetname "/right/")
 		(sheetfile "right.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -2174,46 +2122,6 @@
 			(layer "F.CrtYd")
 			(uuid "d9cba2fc-64ae-485b-acb0-ac4e72a79520")
 		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end 1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "a5cfec21-8bec-4573-a4c9-99ac5ba3071d")
-		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end -1.8 -3.2)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "dfa85ce7-65ac-4888-ab98-ee6267ce067e")
-		)
-		(fp_line
-			(start 1.8 -6.3)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "6da71861-a7a1-4362-876b-ee13ec53d902")
-		)
-		(fp_line
-			(start -1.8 -3.2)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "0a682e8e-1556-4e31-abb1-b94ade1f73df")
-		)
 		(pad "" np_thru_hole circle
 			(at -5.08 0 180)
 			(size 1.9 1.9)
@@ -2268,7 +2176,7 @@
 			(uuid "3c90812e-5113-4e1b-99af-fb0cf9885560")
 		)
 		(embedded_fonts no)
-		(model "/Users/foostan/go/src/github.com/foostan/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
+		(model "${KIPRJMOD}/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
 			(offset
 				(xyz 1.3 7.6 1.6)
 			)
@@ -2336,12 +2244,6 @@
 		(path "/50d96a5e-3d25-4129-9495-15388c76587f/2c9cb870-ead5-4cbb-8aaf-0bea074650f0")
 		(sheetname "/right/")
 		(sheetfile "right.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -2441,46 +2343,6 @@
 			(layer "F.CrtYd")
 			(uuid "b7f733ea-0c4f-4969-969c-2d6c835620e7")
 		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end 1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "b2b8ec1b-f3aa-4bc4-813e-2fd2ba5430ca")
-		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end -1.8 -3.2)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "1c4ed026-5116-4407-9f55-e346ba6f8721")
-		)
-		(fp_line
-			(start 1.8 -6.3)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "7e3cc731-d1ad-49fd-bf8a-5d724a5a4213")
-		)
-		(fp_line
-			(start -1.8 -3.2)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "3520bae2-0613-418a-92d4-ce3f7fd80a96")
-		)
 		(pad "" np_thru_hole circle
 			(at -5.08 0 180)
 			(size 1.9 1.9)
@@ -2535,7 +2397,7 @@
 			(uuid "2a29083e-24db-4f3d-97a6-e010db097038")
 		)
 		(embedded_fonts no)
-		(model "/Users/foostan/go/src/github.com/foostan/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
+		(model "${KIPRJMOD}/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
 			(offset
 				(xyz 1.3 7.6 1.6)
 			)
@@ -2550,7 +2412,7 @@
 	(footprint "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"
 		(layer "B.Cu")
 		(uuid "18440d19-4397-4d85-958b-b3d473921e38")
-		(at 8.5 0 90)
+		(at 8 0 90)
 		(descr "USB 2.0 Type C Receptacle, GCT, 16P, top mounted, horizontal, 5A: https://gct.co/files/drawings/usb4105.pdf")
 		(tags "USB C Type-C Receptacle SMD USB 2.0 16P 16C USB4105-15-A USB4105-15-A-060 USB4105-15-A-120 USB4105-GF-A USB4105-GF-A-060 USB4105-GF-A-120")
 		(property "Reference" "J101"
@@ -2917,12 +2779,6 @@
 		(path "/50d96a5e-3d25-4129-9495-15388c76587f/69d28473-ae2a-455e-a126-601dcc311eb7")
 		(sheetname "/right/")
 		(sheetfile "right.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -3022,46 +2878,6 @@
 			(layer "F.CrtYd")
 			(uuid "7ba52917-8c23-4090-9fa3-a9cc507e6a03")
 		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end 1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "5deca327-4e6e-4526-8c9f-4d54603b486e")
-		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end -1.8 -3.2)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "491d7b93-09e8-4553-9c31-d3d50a4bd6f8")
-		)
-		(fp_line
-			(start 1.8 -6.3)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "382a49ab-83ff-40fd-9085-42c367129751")
-		)
-		(fp_line
-			(start -1.8 -3.2)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "c1ac6094-f123-4e3a-a1f4-d2c0c601172f")
-		)
 		(pad "" np_thru_hole circle
 			(at -5.08 0 180)
 			(size 1.9 1.9)
@@ -3116,7 +2932,7 @@
 			(uuid "bf42bc10-6ffe-46d1-ad12-bbb69cbf33f2")
 		)
 		(embedded_fonts no)
-		(model "/Users/foostan/go/src/github.com/foostan/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
+		(model "${KIPRJMOD}/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
 			(offset
 				(xyz 1.3 7.6 1.6)
 			)
@@ -3184,12 +3000,6 @@
 		(path "/089db7cd-2934-428b-a62a-55e0735649ba/dd447255-942f-45db-9db0-2de610c5109c")
 		(sheetname "/left/")
 		(sheetfile "left.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -3289,46 +3099,6 @@
 			(layer "F.CrtYd")
 			(uuid "d880d40b-b136-46ca-9a87-f491c0511312")
 		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end 1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "51ffdd14-6c13-455a-9fb4-22c9cf902fa5")
-		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end -1.8 -3.2)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "fd647cec-71c2-4edb-8eea-399831680007")
-		)
-		(fp_line
-			(start 1.8 -6.3)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "dd6ac64b-cf11-401d-9e5c-b8b7f8ba55fb")
-		)
-		(fp_line
-			(start -1.8 -3.2)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "9d63a7c5-d120-452b-bb85-96c62ef06039")
-		)
 		(pad "" np_thru_hole circle
 			(at -5.08 0 180)
 			(size 1.9 1.9)
@@ -3383,7 +3153,7 @@
 			(uuid "8a523fc1-9965-4501-94cf-e5896fc6c604")
 		)
 		(embedded_fonts no)
-		(model "/Users/foostan/go/src/github.com/foostan/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
+		(model "${KIPRJMOD}/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
 			(offset
 				(xyz 1.3 7.6 1.6)
 			)
@@ -3451,12 +3221,6 @@
 		(path "/089db7cd-2934-428b-a62a-55e0735649ba/08f128da-5d97-4f55-93dd-6717b82a7f39")
 		(sheetname "/left/")
 		(sheetfile "left.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -3556,46 +3320,6 @@
 			(layer "F.CrtYd")
 			(uuid "0aee47a4-ef42-46f6-9d79-f0c8aae84c02")
 		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end 1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "b5387c13-5ce5-4d12-b796-008011ae20cf")
-		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end -1.8 -3.2)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "928cf9d7-e8fc-4b28-b1bb-12e48da5be4a")
-		)
-		(fp_line
-			(start 1.8 -6.3)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "99a53018-16f3-44ea-ad3a-888b112205f3")
-		)
-		(fp_line
-			(start -1.8 -3.2)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "4e7ad84c-afcb-477b-ab10-f9ad6325a1a6")
-		)
 		(pad "" np_thru_hole circle
 			(at -5.08 0 180)
 			(size 1.9 1.9)
@@ -3650,7 +3374,7 @@
 			(uuid "137604f7-9433-4ac4-9251-8dc6f7a9a180")
 		)
 		(embedded_fonts no)
-		(model "/Users/foostan/go/src/github.com/foostan/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
+		(model "${KIPRJMOD}/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
 			(offset
 				(xyz 1.3 7.6 1.6)
 			)
@@ -3718,12 +3442,6 @@
 		(path "/50d96a5e-3d25-4129-9495-15388c76587f/d3c18c21-5711-435c-b44c-a95ad88844a1")
 		(sheetname "/right/")
 		(sheetfile "right.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -3823,46 +3541,6 @@
 			(layer "F.CrtYd")
 			(uuid "a425c9c7-df56-45f8-a66d-61fb79059ee6")
 		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end 1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "74c8a159-eeb2-4b2f-8ddf-0c3d07a9ed13")
-		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end -1.8 -3.2)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "602343f6-84a0-4e1b-8d75-a3deaa76baba")
-		)
-		(fp_line
-			(start 1.8 -6.3)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "9d6a04e7-f3a7-4f26-8ce6-59ab194e3219")
-		)
-		(fp_line
-			(start -1.8 -3.2)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "a45e42d5-926e-438d-8312-f61c53b02f46")
-		)
 		(pad "" np_thru_hole circle
 			(at -5.08 0 180)
 			(size 1.9 1.9)
@@ -3917,7 +3595,7 @@
 			(uuid "3a9504b0-866f-4d1d-9d52-bff6284cf616")
 		)
 		(embedded_fonts no)
-		(model "/Users/foostan/go/src/github.com/foostan/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
+		(model "${KIPRJMOD}/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
 			(offset
 				(xyz 1.3 7.6 1.6)
 			)
@@ -4722,12 +4400,6 @@
 		(path "/50d96a5e-3d25-4129-9495-15388c76587f/c04c0667-668c-4229-929e-478d9cf0e039")
 		(sheetname "/right/")
 		(sheetfile "right.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -4827,46 +4499,6 @@
 			(layer "F.CrtYd")
 			(uuid "528d2338-4807-4cef-9234-955f5bbae7e1")
 		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end 1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "b2d0e949-397a-4b3e-8e57-cf30bb50419e")
-		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end -1.8 -3.2)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "8ef8562d-d23f-45e9-ad14-2fe78092f49a")
-		)
-		(fp_line
-			(start 1.8 -6.3)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "b932d96c-1c4c-430c-bbf9-f8b78eeb55ff")
-		)
-		(fp_line
-			(start -1.8 -3.2)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "fd4b8fcd-4fbb-4371-8487-fb58d97dfaa0")
-		)
 		(pad "" np_thru_hole circle
 			(at -5.08 0 180)
 			(size 1.9 1.9)
@@ -4921,7 +4553,7 @@
 			(uuid "fa82f400-f321-47da-9ec4-9a7851882b0e")
 		)
 		(embedded_fonts no)
-		(model "/Users/foostan/go/src/github.com/foostan/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
+		(model "${KIPRJMOD}/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
 			(offset
 				(xyz 1.3 7.6 1.6)
 			)
@@ -5726,12 +5358,6 @@
 		(path "/50d96a5e-3d25-4129-9495-15388c76587f/2190235b-4719-4bac-890f-6ac80491a1d6")
 		(sheetname "/right/")
 		(sheetfile "right.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -5831,46 +5457,6 @@
 			(layer "F.CrtYd")
 			(uuid "5b566cce-0107-4366-9ba2-ed2e30773a95")
 		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end 1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "3bc8cfbb-f1c2-4c58-ab57-fa0a76ba02c0")
-		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end -1.8 -3.2)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "2ddce5c3-0f2c-4f16-9e09-7606ae978d1c")
-		)
-		(fp_line
-			(start 1.8 -6.3)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "67e2f63a-f161-4c4a-9b94-40e8dc48de72")
-		)
-		(fp_line
-			(start -1.8 -3.2)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "14d7daeb-2f11-47a2-b50f-5714eddf46e6")
-		)
 		(pad "" np_thru_hole circle
 			(at -5.08 0 180)
 			(size 1.9 1.9)
@@ -5925,7 +5511,7 @@
 			(uuid "df3122c9-f5fb-4eb7-854d-52275eb6643c")
 		)
 		(embedded_fonts no)
-		(model "/Users/foostan/go/src/github.com/foostan/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
+		(model "${KIPRJMOD}/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
 			(offset
 				(xyz 1.3 7.6 1.6)
 			)
@@ -5993,12 +5579,6 @@
 		(path "/089db7cd-2934-428b-a62a-55e0735649ba/c5028db0-03c8-4680-9a21-475bc9c7aa4d")
 		(sheetname "/left/")
 		(sheetfile "left.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -6098,46 +5678,6 @@
 			(layer "F.CrtYd")
 			(uuid "44299e13-52c6-4873-99ea-591d7329daad")
 		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end 1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "a21363b4-fad7-4828-a691-46f2f19b791a")
-		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end -1.8 -3.2)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "bc32ac4d-37ba-49b5-8f4b-74daec082866")
-		)
-		(fp_line
-			(start 1.8 -6.3)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "c649671e-4f5f-4d45-a3ab-cabc96178ad7")
-		)
-		(fp_line
-			(start -1.8 -3.2)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "d032bc39-1d21-4de2-9418-102fcf325280")
-		)
 		(pad "" np_thru_hole circle
 			(at -5.08 0 180)
 			(size 1.9 1.9)
@@ -6192,7 +5732,7 @@
 			(uuid "fee3f4bb-14d2-454b-82b5-08cfa43424e2")
 		)
 		(embedded_fonts no)
-		(model "/Users/foostan/go/src/github.com/foostan/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
+		(model "${KIPRJMOD}/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
 			(offset
 				(xyz 1.3 7.6 1.6)
 			)
@@ -6260,12 +5800,6 @@
 		(path "/089db7cd-2934-428b-a62a-55e0735649ba/afbeccb9-0929-402f-b068-684d893acfb3")
 		(sheetname "/left/")
 		(sheetfile "left.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -6365,46 +5899,6 @@
 			(layer "F.CrtYd")
 			(uuid "636a4db4-3d54-457a-82a2-118205f08b9a")
 		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end 1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "7ec45bfb-1214-45f2-a030-351cbd1eb2ea")
-		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end -1.8 -3.2)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "82611120-cfac-4d91-b928-5e0687286574")
-		)
-		(fp_line
-			(start 1.8 -6.3)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "15b02ce1-d7f6-4843-a863-4f47a4264259")
-		)
-		(fp_line
-			(start -1.8 -3.2)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "39b5d6b0-fc70-4444-890f-e61897aa2d05")
-		)
 		(pad "" np_thru_hole circle
 			(at -5.08 0 180)
 			(size 1.9 1.9)
@@ -6459,7 +5953,7 @@
 			(uuid "6f0b947d-1c1b-4255-907f-e63c6d7ba92b")
 		)
 		(embedded_fonts no)
-		(model "/Users/foostan/go/src/github.com/foostan/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
+		(model "${KIPRJMOD}/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
 			(offset
 				(xyz 1.3 7.6 1.6)
 			)
@@ -6527,12 +6021,6 @@
 		(path "/089db7cd-2934-428b-a62a-55e0735649ba/44f55e27-ec00-47ef-96f8-d2f13a4fcc01")
 		(sheetname "/left/")
 		(sheetfile "left.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -6632,46 +6120,6 @@
 			(layer "F.CrtYd")
 			(uuid "8187b184-446e-4ff2-803c-26a904993e7f")
 		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end 1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "163134ec-3bad-4019-80f9-ee7d251cb19a")
-		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end -1.8 -3.2)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "f89e94a6-d92d-48ef-8472-eb20c44481af")
-		)
-		(fp_line
-			(start 1.8 -6.3)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "6b2e205a-d8dc-4c51-9424-4b159d632ecd")
-		)
-		(fp_line
-			(start -1.8 -3.2)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "84740e6d-d0a2-4d4e-8e61-7cea91c78c10")
-		)
 		(pad "" np_thru_hole circle
 			(at -5.08 0 180)
 			(size 1.9 1.9)
@@ -6726,7 +6174,7 @@
 			(uuid "74fd375f-b184-4a5e-a223-aab55e1add42")
 		)
 		(embedded_fonts no)
-		(model "/Users/foostan/go/src/github.com/foostan/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
+		(model "${KIPRJMOD}/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
 			(offset
 				(xyz 1.3 7.6 1.6)
 			)
@@ -6794,12 +6242,6 @@
 		(path "/50d96a5e-3d25-4129-9495-15388c76587f/c7e7aa05-ffbe-4396-b944-0d63c098a66b")
 		(sheetname "/right/")
 		(sheetfile "right.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -6899,46 +6341,6 @@
 			(layer "F.CrtYd")
 			(uuid "c3bc86f9-c8b4-45b9-9735-f0d8644334a3")
 		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end 1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "6a11751d-77a7-418a-9265-27c36779102d")
-		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end -1.8 -3.2)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "63df162d-efca-42ca-9d3d-0c876a26d625")
-		)
-		(fp_line
-			(start 1.8 -6.3)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "a1b96c92-bf30-4a18-8c41-9e2abe6d0d05")
-		)
-		(fp_line
-			(start -1.8 -3.2)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "d22f54ad-e01f-4928-85b0-95390ebaa4eb")
-		)
 		(pad "" np_thru_hole circle
 			(at -5.08 0 180)
 			(size 1.9 1.9)
@@ -6993,7 +6395,7 @@
 			(uuid "5b50e41c-0ad1-4f16-ac3c-9be700cfee78")
 		)
 		(embedded_fonts no)
-		(model "/Users/foostan/go/src/github.com/foostan/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
+		(model "${KIPRJMOD}/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
 			(offset
 				(xyz 1.3 7.6 1.6)
 			)
@@ -7061,12 +6463,6 @@
 		(path "/50d96a5e-3d25-4129-9495-15388c76587f/7220374c-2436-4925-9f25-88a7a8fa7423")
 		(sheetname "/right/")
 		(sheetfile "right.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -7166,46 +6562,6 @@
 			(layer "F.CrtYd")
 			(uuid "14a7e192-bef4-464d-b8df-1768b51534fd")
 		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end 1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "6861dc23-2679-4e6e-b7f2-e9dcb8b471fb")
-		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end -1.8 -3.2)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "d72636de-b525-4383-9190-350407794743")
-		)
-		(fp_line
-			(start 1.8 -6.3)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "34ac755d-55fd-47cf-9346-10c57fc7d6e6")
-		)
-		(fp_line
-			(start -1.8 -3.2)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "31c47834-8ea0-4806-abba-5cc44696639d")
-		)
 		(pad "" np_thru_hole circle
 			(at -5.08 0 180)
 			(size 1.9 1.9)
@@ -7260,7 +6616,7 @@
 			(uuid "d35cf54e-d7ca-45dd-adb3-482abbfd4b8d")
 		)
 		(embedded_fonts no)
-		(model "/Users/foostan/go/src/github.com/foostan/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
+		(model "${KIPRJMOD}/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
 			(offset
 				(xyz 1.3 7.6 1.6)
 			)
@@ -7328,12 +6684,6 @@
 		(path "/089db7cd-2934-428b-a62a-55e0735649ba/cca8555c-1399-43fe-9b91-22e865d5dce5")
 		(sheetname "/left/")
 		(sheetfile "left.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -7342,7 +6692,7 @@
 				(xy 5.25 5.65) (xy 5.4 5.4) (xy 5.5 5) (xy 5.5 4.6) (xy 5.35 4.5) (xy 5.2 4.4) (xy 4.75 4.65) (xy 4.5 4.75)
 				(xy 4.05 4.85) (xy 3.55 4.85) (xy 2.95 4.7) (xy 2.45 4.4) (xy 2.15 4.15) (xy 1.75 3.6) (xy 1.55 3.05)
 				(xy 1.5 2.6) (xy 1.25 2.799999) (xy 0.9 2.9) (xy 0.4 2.95) (xy -1.65 2.95) (xy -1.2 3.2) (xy -0.95 3.4)
-				(xy -0.65 3.75) (xy -0.499998 4) (xy -0.35 4.35) (xy -0.25 4.75) (xy -0.25 5.05) (xy -0.25 5.4)
+				(xy -0.65 3.75) (xy -0.499999 4) (xy -0.35 4.35) (xy -0.25 4.75) (xy -0.25 5.05) (xy -0.25 5.4)
 				(xy -0.3 5.65) (xy -0.45 6.05) (xy -0.75 6.5)
 			)
 			(stroke
@@ -7433,46 +6783,6 @@
 			(layer "F.CrtYd")
 			(uuid "32637528-ec58-4ef2-adc0-ef99b194948c")
 		)
-		(fp_line
-			(start 1.8 -6.3)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "14fbfb2e-b371-4c74-a60e-4a3dbf22df76")
-		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end 1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "7de7b76b-7e25-44b8-b6f1-20933d3d61a1")
-		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end -1.8 -3.2)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "b823a6ab-8551-4b74-9656-9ea5f646318e")
-		)
-		(fp_line
-			(start -1.8 -3.2)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "8e54cc8a-24c3-4fdd-9195-5c2c9c163455")
-		)
 		(pad "" np_thru_hole circle
 			(at -5.08 0 168.06)
 			(size 1.9 1.9)
@@ -7527,7 +6837,7 @@
 			(uuid "87f41b84-3789-4832-90c3-5b40f3b3cf45")
 		)
 		(embedded_fonts no)
-		(model "/Users/foostan/go/src/github.com/foostan/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
+		(model "${KIPRJMOD}/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
 			(offset
 				(xyz 1.3 7.6 1.6)
 			)
@@ -7595,12 +6905,6 @@
 		(path "/50d96a5e-3d25-4129-9495-15388c76587f/0718ee63-d41b-4e85-b3cd-57f3e5bb00b8")
 		(sheetname "/right/")
 		(sheetfile "right.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -7700,46 +7004,6 @@
 			(layer "F.CrtYd")
 			(uuid "70680a6b-8a8b-4761-a904-0e6370a52cec")
 		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end 1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "a5bcca49-204c-4601-bf35-3785fbc71821")
-		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end -1.8 -3.2)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "f1cbb0ec-6923-48ca-a719-24975a0c2830")
-		)
-		(fp_line
-			(start 1.8 -6.3)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "57d3f2b7-0466-411b-8084-e93c6150f542")
-		)
-		(fp_line
-			(start -1.8 -3.2)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "2eab8385-0c80-44cf-a03a-c05e4d2659c5")
-		)
 		(pad "" np_thru_hole circle
 			(at -5.08 0 180)
 			(size 1.9 1.9)
@@ -7794,7 +7058,7 @@
 			(uuid "1e381873-f229-4281-acb1-30d050739a5f")
 		)
 		(embedded_fonts no)
-		(model "/Users/foostan/go/src/github.com/foostan/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
+		(model "${KIPRJMOD}/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
 			(offset
 				(xyz 1.3 7.6 1.6)
 			)
@@ -7862,12 +7126,6 @@
 		(path "/089db7cd-2934-428b-a62a-55e0735649ba/185c227d-fdc2-4199-99b0-1f02e241cdb3")
 		(sheetname "/left/")
 		(sheetfile "left.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -7967,46 +7225,6 @@
 			(layer "F.CrtYd")
 			(uuid "fbc006b7-51bf-4594-8b3d-cec91dc7a6f9")
 		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end 1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "811e4aae-0a62-445b-b1b9-1bd7243560cc")
-		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end -1.8 -3.2)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "000ca2c5-7435-4cb6-966f-33aa266ae269")
-		)
-		(fp_line
-			(start 1.8 -6.3)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "a6a98a19-6580-4ace-b62b-a96db1e194e6")
-		)
-		(fp_line
-			(start -1.8 -3.2)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "fc974d2f-4be2-4740-9f97-8b10229b8ba1")
-		)
 		(pad "" np_thru_hole circle
 			(at -5.08 0 180)
 			(size 1.9 1.9)
@@ -8061,7 +7279,7 @@
 			(uuid "34c3f942-fe57-4223-b358-265c4a485c79")
 		)
 		(embedded_fonts no)
-		(model "/Users/foostan/go/src/github.com/foostan/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
+		(model "${KIPRJMOD}/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
 			(offset
 				(xyz 1.3 7.6 1.6)
 			)
@@ -8129,12 +7347,6 @@
 		(path "/50d96a5e-3d25-4129-9495-15388c76587f/06ce21b8-0366-4cba-a5bb-52eefd2bbd5d")
 		(sheetname "/right/")
 		(sheetfile "right.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -8234,46 +7446,6 @@
 			(layer "F.CrtYd")
 			(uuid "54ad9fe2-1cbd-47c9-a765-3e3d64668828")
 		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end 1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "59df8c75-4f04-43d5-8d4a-85c22ff5d49d")
-		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end -1.8 -3.2)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "57a50fa3-87a5-41d9-a868-2c6e93a1404e")
-		)
-		(fp_line
-			(start 1.8 -6.3)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "ef3bec6a-e207-4469-baf8-7ccd5a504b94")
-		)
-		(fp_line
-			(start -1.8 -3.2)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "16455625-6f50-42c9-bd94-42c389b4a3a4")
-		)
 		(pad "" np_thru_hole circle
 			(at -5.08 0 180)
 			(size 1.9 1.9)
@@ -8328,7 +7500,7 @@
 			(uuid "9304a01e-5f93-447b-8963-1e5a7741d391")
 		)
 		(embedded_fonts no)
-		(model "/Users/foostan/go/src/github.com/foostan/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
+		(model "${KIPRJMOD}/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
 			(offset
 				(xyz 1.3 7.6 1.6)
 			)
@@ -8343,14 +7515,14 @@
 	(footprint "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"
 		(layer "B.Cu")
 		(uuid "55548868-5a90-4fff-bc8b-1017df5cf5c9")
-		(at -8.5 0 -90)
+		(at -8 0 -90)
 		(descr "USB 2.0 Type C Receptacle, GCT, 16P, top mounted, horizontal, 5A: https://gct.co/files/drawings/usb4105.pdf")
 		(tags "USB C Type-C Receptacle SMD USB 2.0 16P 16C USB4105-15-A USB4105-15-A-060 USB4105-15-A-120 USB4105-GF-A USB4105-GF-A-060 USB4105-GF-A-120")
 		(property "Reference" "J100"
 			(at 0 5.5 90)
 			(unlocked yes)
 			(layer "B.SilkS")
-			(uuid "5c4431ca-9d6b-4f44-985b-61017c6bc895")
+			(uuid "52094968-4071-4a7d-919b-77b528230469")
 			(effects
 				(font
 					(size 1 1)
@@ -8363,7 +7535,7 @@
 			(at 0 -5 90)
 			(unlocked yes)
 			(layer "B.Fab")
-			(uuid "742bca6c-a26a-4966-ac90-8374c3299316")
+			(uuid "e757aa7f-da34-41c2-a3aa-5a0c4bbfa932")
 			(effects
 				(font
 					(size 1 1)
@@ -8377,7 +7549,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "74be6162-5108-4411-b77b-a759b29b06ac")
+			(uuid "bfe0d68f-a3ba-4776-8171-0fd71a1d875c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8391,7 +7563,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "53d89550-9cd6-4801-a379-ec52efe1ac90")
+			(uuid "6493be50-f6a1-4751-a4e8-1e8284cbf372")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8710,12 +7882,6 @@
 		(path "/089db7cd-2934-428b-a62a-55e0735649ba/463e9906-104f-4e1f-8efd-acf141caff15")
 		(sheetname "/left/")
 		(sheetfile "left.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -8815,46 +7981,6 @@
 			(layer "F.CrtYd")
 			(uuid "edeb80ae-86b3-445d-8388-1da454ce9cb9")
 		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end 1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "9d65aa63-1075-43ca-a315-7cedeb005aea")
-		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end -1.8 -3.2)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "58420627-aeca-473d-8d77-a01a6363516f")
-		)
-		(fp_line
-			(start 1.8 -6.3)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "3a0dd6f5-9ed8-4704-9dc4-a4bda8d1d157")
-		)
-		(fp_line
-			(start -1.8 -3.2)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "ecfe26c5-093d-4d9d-b763-e42297a000a2")
-		)
 		(pad "" np_thru_hole circle
 			(at -5.08 0 180)
 			(size 1.9 1.9)
@@ -8909,7 +8035,7 @@
 			(uuid "2dab69a0-6c4d-4eab-8fc9-5e229ae9d3d9")
 		)
 		(embedded_fonts no)
-		(model "/Users/foostan/go/src/github.com/foostan/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
+		(model "${KIPRJMOD}/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
 			(offset
 				(xyz 1.3 7.6 1.6)
 			)
@@ -8977,12 +8103,6 @@
 		(path "/089db7cd-2934-428b-a62a-55e0735649ba/26318ad0-3060-4adb-8041-ce709327f2df")
 		(sheetname "/left/")
 		(sheetfile "left.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -9082,46 +8202,6 @@
 			(layer "F.CrtYd")
 			(uuid "bb5598c2-eb61-496c-b70d-9203df7d001b")
 		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end 1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "7d2ea6b6-12c3-4c18-945a-4898574a52fc")
-		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end -1.8 -3.2)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "fd275851-5d66-4b86-b579-ebd1dfde3900")
-		)
-		(fp_line
-			(start 1.8 -6.3)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "52b45586-0add-41f9-8778-eacda60809a6")
-		)
-		(fp_line
-			(start -1.8 -3.2)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "5707bc5e-2600-42a5-b9b8-6e9214bffd14")
-		)
 		(pad "" np_thru_hole circle
 			(at -5.08 0 180)
 			(size 1.9 1.9)
@@ -9176,7 +8256,7 @@
 			(uuid "ac6c2fab-148e-4d02-9b34-2ab5f46e5f5e")
 		)
 		(embedded_fonts no)
-		(model "/Users/foostan/go/src/github.com/foostan/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
+		(model "${KIPRJMOD}/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
 			(offset
 				(xyz 1.3 7.6 1.6)
 			)
@@ -9244,12 +8324,6 @@
 		(path "/50d96a5e-3d25-4129-9495-15388c76587f/ad63564d-68f4-4b73-838f-e6cb096f55c1")
 		(sheetname "/right/")
 		(sheetfile "right.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -9349,46 +8423,6 @@
 			(layer "F.CrtYd")
 			(uuid "6362846f-6985-4c8b-82c2-2f9ec76aff25")
 		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end 1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "3ec0c5e3-60be-4115-839c-a25262a42e75")
-		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end -1.8 -3.2)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "f196a046-4f99-490f-9815-1393203f5ff3")
-		)
-		(fp_line
-			(start 1.8 -6.3)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "fd6a0ba1-0eca-41fa-b590-7529024e2a1a")
-		)
-		(fp_line
-			(start -1.8 -3.2)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "0985b6fd-183e-44f9-9ff9-5c66bb6134e2")
-		)
 		(pad "" np_thru_hole circle
 			(at -5.08 0 180)
 			(size 1.9 1.9)
@@ -9443,7 +8477,7 @@
 			(uuid "f408fbad-5dc4-482b-80fc-3167ed47d7a0")
 		)
 		(embedded_fonts no)
-		(model "/Users/foostan/go/src/github.com/foostan/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
+		(model "${KIPRJMOD}/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
 			(offset
 				(xyz 1.3 7.6 1.6)
 			)
@@ -9610,46 +8644,6 @@
 			(layer "F.CrtYd")
 			(uuid "08f6ebb2-54f3-4576-81a4-c9b32dd30d62")
 		)
-		(fp_line
-			(start 1.8 -6.3)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "d03c1ec0-0270-47c4-8d70-31b24ba8dc43")
-		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end 1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "299664ba-def5-492f-aaa6-d15f40b8657f")
-		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end -1.8 -3.2)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "e29c517d-c946-45a1-9a63-efa46310a7c7")
-		)
-		(fp_line
-			(start -1.8 -3.2)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "3000bcb6-677f-401c-8b8b-ce907a91d5db")
-		)
 		(pad "" np_thru_hole circle
 			(at -5.08 0 113.88)
 			(size 1.9 1.9)
@@ -9704,7 +8698,7 @@
 			(uuid "e6c5fc86-bc95-41c3-9923-80582757d8ff")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/common/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
+		(model "${KIPRJMOD}/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
 			(offset
 				(xyz 1.3 7.6 1.6)
 			)
@@ -9772,12 +8766,6 @@
 		(path "/089db7cd-2934-428b-a62a-55e0735649ba/1901e972-4f47-4dcb-baf1-a24edaa35a0a")
 		(sheetname "/left/")
 		(sheetfile "left.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -9877,46 +8865,6 @@
 			(layer "F.CrtYd")
 			(uuid "cbfc7853-0a25-4f03-b2ca-a97ff0360bd8")
 		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end 1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "a18a0fc9-5b8b-4f4a-83d4-c1210b734f44")
-		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end -1.8 -3.2)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "de9f770e-bd1f-4351-8de9-3d1f382bafe8")
-		)
-		(fp_line
-			(start 1.8 -6.3)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "c3da2fa8-844a-4cb5-8090-0f89cd5bcb27")
-		)
-		(fp_line
-			(start -1.8 -3.2)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "0dde4077-e7ed-46fc-a39a-8c31fdf839b2")
-		)
 		(pad "" np_thru_hole circle
 			(at -5.08 0 180)
 			(size 1.9 1.9)
@@ -9971,7 +8919,7 @@
 			(uuid "701b0a11-8498-4bd2-a4f3-aaa91dbf7552")
 		)
 		(embedded_fonts no)
-		(model "/Users/foostan/go/src/github.com/foostan/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
+		(model "${KIPRJMOD}/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
 			(offset
 				(xyz 1.3 7.6 1.6)
 			)
@@ -10039,12 +8987,6 @@
 		(path "/50d96a5e-3d25-4129-9495-15388c76587f/77b7df8c-d855-4658-8165-2898fb5a34b9")
 		(sheetname "/right/")
 		(sheetfile "right.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -10144,46 +9086,6 @@
 			(layer "F.CrtYd")
 			(uuid "4431cd7d-a51a-4c9b-8f7b-6b3a2a46ee70")
 		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end 1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "919cfca1-b049-42d4-9b7f-24c61827f53f")
-		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end -1.8 -3.2)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "50dc1104-f407-47ba-b2b4-9416efa2d2f7")
-		)
-		(fp_line
-			(start 1.8 -6.3)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "795f05b5-6eb6-401a-8e40-d898ed455af4")
-		)
-		(fp_line
-			(start -1.8 -3.2)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "ecf80078-6621-4c31-9662-9c4ae94f396d")
-		)
 		(pad "" np_thru_hole circle
 			(at -5.08 0 180)
 			(size 1.9 1.9)
@@ -10238,7 +9140,7 @@
 			(uuid "0f13c826-2d0b-428a-b83f-754eccbd2734")
 		)
 		(embedded_fonts no)
-		(model "/Users/foostan/go/src/github.com/foostan/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
+		(model "${KIPRJMOD}/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
 			(offset
 				(xyz 1.3 7.6 1.6)
 			)
@@ -10726,12 +9628,6 @@
 		(path "/50d96a5e-3d25-4129-9495-15388c76587f/7585795b-7796-4923-a91b-f30d1b179e60")
 		(sheetname "/right/")
 		(sheetfile "right.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -10831,46 +9727,6 @@
 			(layer "F.CrtYd")
 			(uuid "17f3beeb-a89d-4d98-8ed1-c688712f5483")
 		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end 1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "c9967797-c68c-46bb-bcf9-1a4ccd0f45b0")
-		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end -1.8 -3.2)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "6c6c980b-01af-47f5-9fc9-436fe0cbcb19")
-		)
-		(fp_line
-			(start 1.8 -6.3)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "7c5931a9-a4aa-4cb9-b56b-34dfe05dc1fd")
-		)
-		(fp_line
-			(start -1.8 -3.2)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "2ee2b8a2-980a-4a01-809c-ade14807c018")
-		)
 		(pad "" np_thru_hole circle
 			(at -5.08 0 180)
 			(size 1.9 1.9)
@@ -10925,7 +9781,7 @@
 			(uuid "175d706b-cb94-49ff-a409-b1e9ad18ef9a")
 		)
 		(embedded_fonts no)
-		(model "/Users/foostan/go/src/github.com/foostan/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
+		(model "${KIPRJMOD}/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
 			(offset
 				(xyz 1.3 7.6 1.6)
 			)
@@ -10993,19 +9849,13 @@
 		(path "/50d96a5e-3d25-4129-9495-15388c76587f/c8506d02-dd17-4e43-93a2-0bfae92a9ffd")
 		(sheetname "/right/")
 		(sheetfile "right.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
 			(pts
 				(xy 3.6 6.5) (xy 3.8 6.5) (xy 4.1 6.45) (xy 4.4 6.35) (xy 4.599999 6.25) (xy 4.75 6.15) (xy 4.95 6)
 				(xy 5.1 5.85) (xy 5.25 5.65) (xy 5.4 5.4) (xy 5.5 5) (xy 5.5 4.6) (xy 5.35 4.5) (xy 5.2 4.4) (xy 4.75 4.65)
-				(xy 4.5 4.75) (xy 4.05 4.85) (xy 3.55 4.85) (xy 2.95 4.7) (xy 2.45 4.4) (xy 2.15 4.15) (xy 1.75 3.600002)
+				(xy 4.5 4.75) (xy 4.05 4.85) (xy 3.55 4.85) (xy 2.95 4.7) (xy 2.45 4.4) (xy 2.15 4.15) (xy 1.75 3.600001)
 				(xy 1.55 3.05) (xy 1.5 2.6) (xy 1.25 2.8) (xy 0.9 2.9) (xy 0.4 2.95) (xy -1.65 2.95) (xy -1.2 3.2)
 				(xy -0.95 3.4) (xy -0.65 3.75) (xy -0.5 4) (xy -0.35 4.35) (xy -0.25 4.75) (xy -0.25 5.05) (xy -0.25 5.4)
 				(xy -0.3 5.65) (xy -0.45 6.05) (xy -0.75 6.5)
@@ -11098,46 +9948,6 @@
 			(layer "F.CrtYd")
 			(uuid "24b534a3-5a23-462b-92f8-2c6e3df3b96c")
 		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end 1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "2d59bda7-7685-4495-a618-ad6844dae942")
-		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end -1.8 -3.2)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "8415989e-d2d2-4524-9062-2dfa34ddc7bb")
-		)
-		(fp_line
-			(start 1.8 -6.3)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "63386a48-814e-45ae-8cee-3a0136802da4")
-		)
-		(fp_line
-			(start -1.8 -3.2)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "3853975d-59c4-4912-b5bf-410badcb864a")
-		)
 		(pad "" np_thru_hole circle
 			(at -5.08 0 191.94)
 			(size 1.9 1.9)
@@ -11192,7 +10002,7 @@
 			(uuid "fa535d0e-9ee1-462b-ad05-c7ad852f7e74")
 		)
 		(embedded_fonts no)
-		(model "/Users/foostan/go/src/github.com/foostan/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
+		(model "${KIPRJMOD}/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
 			(offset
 				(xyz 1.3 7.6 1.6)
 			)
@@ -11260,12 +10070,6 @@
 		(path "/089db7cd-2934-428b-a62a-55e0735649ba/f3d7103b-935f-4330-a3aa-bd9812100898")
 		(sheetname "/left/")
 		(sheetfile "left.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -11365,46 +10169,6 @@
 			(layer "F.CrtYd")
 			(uuid "1699a61a-1d9b-42e5-90d3-b6a3db6a8da5")
 		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end 1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "574d4602-bfd3-48c0-a3ff-8c28cc859674")
-		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end -1.8 -3.2)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "2819bf25-9b53-472b-982a-51b8ae11daa2")
-		)
-		(fp_line
-			(start 1.8 -6.3)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "ab7073ae-e8c5-4690-8b3f-d237a851e57b")
-		)
-		(fp_line
-			(start -1.8 -3.2)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "33f2963a-d937-4593-97ff-e766ad471c41")
-		)
 		(pad "" np_thru_hole circle
 			(at -5.08 0 180)
 			(size 1.9 1.9)
@@ -11459,7 +10223,7 @@
 			(uuid "34e6aa3b-f7b2-4c5a-9d2b-0f19ba0d6fcc")
 		)
 		(embedded_fonts no)
-		(model "/Users/foostan/go/src/github.com/foostan/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
+		(model "${KIPRJMOD}/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
 			(offset
 				(xyz 1.3 7.6 1.6)
 			)
@@ -11527,12 +10291,6 @@
 		(path "/50d96a5e-3d25-4129-9495-15388c76587f/55b65224-c13f-4813-8c78-97e2ec4cb5e0")
 		(sheetname "/right/")
 		(sheetfile "right.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -11632,46 +10390,6 @@
 			(layer "F.CrtYd")
 			(uuid "00f47c4b-74bd-43d0-8ee2-56a221aef915")
 		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end 1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "4b3614df-3edf-4ee5-9f05-4a7db1ddebd5")
-		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end -1.8 -3.2)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "47eb1d45-b09f-4a03-bfde-139fc867894e")
-		)
-		(fp_line
-			(start 1.8 -6.3)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "545a2a85-b92f-4b6a-9cb1-d5fd236a517e")
-		)
-		(fp_line
-			(start -1.8 -3.2)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "c08be6ab-746d-4938-9c9d-cfb3ef36a09c")
-		)
 		(pad "" np_thru_hole circle
 			(at -5.08 0 180)
 			(size 1.9 1.9)
@@ -11726,7 +10444,7 @@
 			(uuid "64cb1d52-e982-4a13-9bec-3a259180d36e")
 		)
 		(embedded_fonts no)
-		(model "/Users/foostan/go/src/github.com/foostan/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
+		(model "${KIPRJMOD}/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
 			(offset
 				(xyz 1.3 7.6 1.6)
 			)
@@ -11794,12 +10512,6 @@
 		(path "/089db7cd-2934-428b-a62a-55e0735649ba/5e803f82-dcb9-4850-b958-f7ad300cf468")
 		(sheetname "/left/")
 		(sheetfile "left.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -11899,46 +10611,6 @@
 			(layer "F.CrtYd")
 			(uuid "0d4de3a2-d924-416c-afd8-5b659cf59f21")
 		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end 1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "269902ed-b6bb-47df-a668-d848061a3349")
-		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end -1.8 -3.2)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "cc715783-556d-4533-bc79-f0520f6d7e03")
-		)
-		(fp_line
-			(start 1.8 -6.3)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "f186aa83-d4f9-4ce6-a28d-a165feba4a0b")
-		)
-		(fp_line
-			(start -1.8 -3.2)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "6476c50b-24e4-4f42-9186-6b53ff91fee9")
-		)
 		(pad "" np_thru_hole circle
 			(at -5.08 0 180)
 			(size 1.9 1.9)
@@ -11993,7 +10665,7 @@
 			(uuid "2533b989-d657-49f0-adf0-3c9f1460b2a7")
 		)
 		(embedded_fonts no)
-		(model "/Users/foostan/go/src/github.com/foostan/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
+		(model "${KIPRJMOD}/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
 			(offset
 				(xyz 1.3 7.6 1.6)
 			)
@@ -12481,12 +11153,6 @@
 		(path "/089db7cd-2934-428b-a62a-55e0735649ba/2fe16295-839b-4c35-aabd-d5ed5ce3b2db")
 		(sheetname "/left/")
 		(sheetfile "left.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -12586,46 +11252,6 @@
 			(layer "F.CrtYd")
 			(uuid "18e67601-36a0-4d20-acbe-0e2ea9e1dfba")
 		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end 1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "fe249cff-6325-4914-be89-d385ca0ddb59")
-		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end -1.8 -3.2)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "ef0b27db-86b1-4b4c-a33c-3f31d033c6b6")
-		)
-		(fp_line
-			(start 1.8 -6.3)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "13a75cad-bd5f-452f-9c92-f5e86f8f6d71")
-		)
-		(fp_line
-			(start -1.8 -3.2)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "6460b931-852f-4b34-b703-c0e403b10ba3")
-		)
 		(pad "" np_thru_hole circle
 			(at -5.08 0 180)
 			(size 1.9 1.9)
@@ -12680,7 +11306,7 @@
 			(uuid "8c607f29-8ad3-4cd3-b29b-bb56365dddbb")
 		)
 		(embedded_fonts no)
-		(model "/Users/foostan/go/src/github.com/foostan/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
+		(model "${KIPRJMOD}/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
 			(offset
 				(xyz 1.3 7.6 1.6)
 			)
@@ -12748,12 +11374,6 @@
 		(path "/50d96a5e-3d25-4129-9495-15388c76587f/d4c9d4df-c137-4bf0-9b26-e066898c4cfd")
 		(sheetname "/right/")
 		(sheetfile "right.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -12853,46 +11473,6 @@
 			(layer "F.CrtYd")
 			(uuid "86d9f74c-da1e-482a-afaf-8ece0abcf3db")
 		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end 1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "ff44e260-d056-4cce-bb4d-75ff50b0957e")
-		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end -1.8 -3.2)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "c2015b36-8a69-4257-835a-2271cd543776")
-		)
-		(fp_line
-			(start 1.8 -6.3)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "557f9c5d-6935-4ce3-85f0-0ee0837f7d7b")
-		)
-		(fp_line
-			(start -1.8 -3.2)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "fddaee32-4ef8-4c4a-894c-4ac1183c5c63")
-		)
 		(pad "" np_thru_hole circle
 			(at -5.08 0 180)
 			(size 1.9 1.9)
@@ -12947,7 +11527,7 @@
 			(uuid "112b2684-e2c2-48e8-80c2-c82deb0d2d75")
 		)
 		(embedded_fonts no)
-		(model "/Users/foostan/go/src/github.com/foostan/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
+		(model "${KIPRJMOD}/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
 			(offset
 				(xyz 1.3 7.6 1.6)
 			)
@@ -13015,12 +11595,6 @@
 		(path "/089db7cd-2934-428b-a62a-55e0735649ba/b4e34a05-9f0b-47a6-b849-c05bc6a1b990")
 		(sheetname "/left/")
 		(sheetfile "left.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -13120,46 +11694,6 @@
 			(layer "F.CrtYd")
 			(uuid "cb4d96df-047c-4ed4-bc5f-3f2c03bc0f20")
 		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end 1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "21bdf2ae-25d3-409a-a895-70a72e40b4fc")
-		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end -1.8 -3.2)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "0d90c98a-4ebd-4185-8753-08b46e7ed631")
-		)
-		(fp_line
-			(start 1.8 -6.3)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "7c68cbca-65de-49eb-823b-78b0137abe55")
-		)
-		(fp_line
-			(start -1.8 -3.2)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "cd77e0e4-89a1-48a5-9c5d-25cf6f1a3867")
-		)
 		(pad "" np_thru_hole circle
 			(at -5.08 0 180)
 			(size 1.9 1.9)
@@ -13214,7 +11748,7 @@
 			(uuid "6fbd186f-6d5c-4796-8141-036e1f65b834")
 		)
 		(embedded_fonts no)
-		(model "/Users/foostan/go/src/github.com/foostan/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
+		(model "${KIPRJMOD}/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
 			(offset
 				(xyz 1.3 7.6 1.6)
 			)
@@ -13282,12 +11816,6 @@
 		(path "/089db7cd-2934-428b-a62a-55e0735649ba/62b5ae5c-d2ed-446a-9d68-459a90712857")
 		(sheetname "/left/")
 		(sheetfile "left.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -13387,46 +11915,6 @@
 			(layer "F.CrtYd")
 			(uuid "0d5b4e68-5be6-42b4-8d10-45d113b3bdb8")
 		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end 1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "4f8863cf-68f4-4ba6-9dda-746821ae219c")
-		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end -1.8 -3.2)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "9d28da1b-27f9-48c2-8e5b-c9781a6036f1")
-		)
-		(fp_line
-			(start 1.8 -6.3)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "af70be0c-ea75-4387-bbb5-41c86073939c")
-		)
-		(fp_line
-			(start -1.8 -3.2)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "a216ee9c-2a71-4e11-b210-d1b4e77bc574")
-		)
 		(pad "" np_thru_hole circle
 			(at -5.08 0 180)
 			(size 1.9 1.9)
@@ -13481,7 +11969,7 @@
 			(uuid "ce8b3e46-9eae-42be-b798-22b693d81ba2")
 		)
 		(embedded_fonts no)
-		(model "/Users/foostan/go/src/github.com/foostan/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
+		(model "${KIPRJMOD}/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
 			(offset
 				(xyz 1.3 7.6 1.6)
 			)
@@ -13549,12 +12037,6 @@
 		(path "/50d96a5e-3d25-4129-9495-15388c76587f/b25cf06d-d0e7-45f0-bca7-ccd53771d448")
 		(sheetname "/right/")
 		(sheetfile "right.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -13654,46 +12136,6 @@
 			(layer "F.CrtYd")
 			(uuid "b31a600f-a509-4309-a985-7cdee9d21384")
 		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end 1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "e921f606-3908-4260-84fb-129f23114456")
-		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end -1.8 -3.2)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "703ad833-9d43-4af4-8329-1d422abf03d5")
-		)
-		(fp_line
-			(start 1.8 -6.3)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "c46fdf53-5b6e-4f0e-9b18-e098a31c2226")
-		)
-		(fp_line
-			(start -1.8 -3.2)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "a91dfe6e-7285-49c2-9553-f23023027746")
-		)
 		(pad "" np_thru_hole circle
 			(at -5.08 0 180)
 			(size 1.9 1.9)
@@ -13748,7 +12190,7 @@
 			(uuid "91e3599a-2396-49a1-8ab4-3932f505603f")
 		)
 		(embedded_fonts no)
-		(model "/Users/foostan/go/src/github.com/foostan/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
+		(model "${KIPRJMOD}/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
 			(offset
 				(xyz 1.3 7.6 1.6)
 			)
@@ -13816,12 +12258,6 @@
 		(path "/50d96a5e-3d25-4129-9495-15388c76587f/8e42b370-b927-426d-afaf-f64b5dbe6f44")
 		(sheetname "/right/")
 		(sheetfile "right.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -13921,46 +12357,6 @@
 			(layer "F.CrtYd")
 			(uuid "9adf3f32-63b3-4226-9fd9-5ff4c8378ae4")
 		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end 1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "caf471c8-99ab-4e0a-a516-bc7a8eca1687")
-		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end -1.8 -3.2)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "991e5e69-dcdb-4219-8485-48ae46233461")
-		)
-		(fp_line
-			(start 1.8 -6.3)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "6625da69-3a64-4353-8103-a77b2db20600")
-		)
-		(fp_line
-			(start -1.8 -3.2)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "a0be1911-26aa-434c-bd5e-6762b098faa0")
-		)
 		(pad "" np_thru_hole circle
 			(at -5.08 0 180)
 			(size 1.9 1.9)
@@ -14015,7 +12411,7 @@
 			(uuid "e322bfe6-5b5c-4181-9baf-ec639676fade")
 		)
 		(embedded_fonts no)
-		(model "/Users/foostan/go/src/github.com/foostan/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
+		(model "${KIPRJMOD}/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
 			(offset
 				(xyz 1.3 7.6 1.6)
 			)
@@ -14083,12 +12479,6 @@
 		(path "/089db7cd-2934-428b-a62a-55e0735649ba/5c8180e9-a884-430d-aa45-815478c2a450")
 		(sheetname "/left/")
 		(sheetfile "left.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -14188,46 +12578,6 @@
 			(layer "F.CrtYd")
 			(uuid "37b7d0d1-0520-4108-a4c6-b55127f45a8a")
 		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end 1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "cc636345-8b1e-4876-99f6-74e085ca804f")
-		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end -1.8 -3.2)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "95c227b7-7a6a-4573-a8aa-9d92b9859a4d")
-		)
-		(fp_line
-			(start 1.8 -6.3)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "ba1c9515-b1bf-473f-899b-f25c120bbfc2")
-		)
-		(fp_line
-			(start -1.8 -3.2)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "2bc530d3-dbb7-4370-a40c-3afe8b7b3bf8")
-		)
 		(pad "" np_thru_hole circle
 			(at -5.08 0 180)
 			(size 1.9 1.9)
@@ -14282,7 +12632,7 @@
 			(uuid "ca0bd84a-ce55-47be-acfe-394510670b11")
 		)
 		(embedded_fonts no)
-		(model "/Users/foostan/go/src/github.com/foostan/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
+		(model "${KIPRJMOD}/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
 			(offset
 				(xyz 1.3 7.6 1.6)
 			)
@@ -14449,46 +12799,6 @@
 			(layer "F.CrtYd")
 			(uuid "9ca5a836-10f5-4db3-9b1a-0492b99a179f")
 		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end -1.8 -3.2)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "db206b35-4e7f-443a-bcfc-97f26e2b207b")
-		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end 1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "5e7d4d01-3405-4d05-bc52-fc8bd46fa58e")
-		)
-		(fp_line
-			(start -1.8 -3.2)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "be1079e2-8482-40d1-9f91-711dad5f28fb")
-		)
-		(fp_line
-			(start 1.8 -6.3)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "d0bd940b-9b7a-4f0a-85fe-43f362dc6c6e")
-		)
 		(pad "" np_thru_hole circle
 			(at -5.08 0 246.12)
 			(size 1.9 1.9)
@@ -14543,7 +12853,7 @@
 			(uuid "bdd0b1a3-c048-4c8f-b71b-04d047c05e9d")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/common/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
+		(model "${KIPRJMOD}/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
 			(offset
 				(xyz 1.3 7.6 1.6)
 			)
@@ -14611,12 +12921,6 @@
 		(path "/50d96a5e-3d25-4129-9495-15388c76587f/1f24a632-b44a-4f84-943b-43e78f588e6e")
 		(sheetname "/right/")
 		(sheetfile "right.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -14716,46 +13020,6 @@
 			(layer "F.CrtYd")
 			(uuid "056fb75e-ddd1-45ed-98d0-3e13b5136e3f")
 		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end 1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "19ec3773-16fc-414f-8e47-2e68cae15dd7")
-		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end -1.8 -3.2)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "1c99b0ef-4277-43af-8fda-bc65e0a59f33")
-		)
-		(fp_line
-			(start 1.8 -6.3)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "3b557520-8071-4f19-8e7f-1cb62ed47dad")
-		)
-		(fp_line
-			(start -1.8 -3.2)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "af48e3dd-0f02-485f-a41c-98618a542658")
-		)
 		(pad "" np_thru_hole circle
 			(at -5.08 0 180)
 			(size 1.9 1.9)
@@ -14810,7 +13074,7 @@
 			(uuid "adc8294c-86a5-4c18-957e-5285a0489775")
 		)
 		(embedded_fonts no)
-		(model "/Users/foostan/go/src/github.com/foostan/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
+		(model "${KIPRJMOD}/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
 			(offset
 				(xyz 1.3 7.6 1.6)
 			)
@@ -14854,7 +13118,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 180)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "db8867da-294a-486c-8e94-637c82575ca3")
@@ -14865,7 +13129,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 0 0 180)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "52c69d1e-2f5f-4262-8a48-ce39467701e5")
@@ -14878,12 +13142,6 @@
 		(path "/089db7cd-2934-428b-a62a-55e0735649ba/8b5fd432-f058-442f-9f2e-854ed4fd3899")
 		(sheetname "/left/")
 		(sheetfile "left.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -14983,46 +13241,6 @@
 			(layer "F.CrtYd")
 			(uuid "ca1a3192-55fd-4685-8b91-f612c4c8a5e9")
 		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end 1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "2bfe9b23-fdf2-4664-a6d1-51bbca64f639")
-		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end -1.8 -3.2)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "258c032b-9f6f-420c-a12c-cf7ce4a0f20b")
-		)
-		(fp_line
-			(start 1.8 -6.3)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "32363d6e-9737-4278-8bfe-dc1d1a292778")
-		)
-		(fp_line
-			(start -1.8 -3.2)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "210d4072-90d8-4dc1-82f2-f64cce015199")
-		)
 		(pad "" np_thru_hole circle
 			(at -5.08 0 180)
 			(size 1.9 1.9)
@@ -15077,7 +13295,7 @@
 			(uuid "8f4d382c-6ce4-446e-beae-285ecff54a50")
 		)
 		(embedded_fonts no)
-		(model "/Users/foostan/go/src/github.com/foostan/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
+		(model "${KIPRJMOD}/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
 			(offset
 				(xyz 1.3 7.6 1.6)
 			)
@@ -15145,12 +13363,6 @@
 		(path "/089db7cd-2934-428b-a62a-55e0735649ba/3bcdd04e-9d9a-4e5c-a99c-5053f7ad6713")
 		(sheetname "/left/")
 		(sheetfile "left.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -15250,46 +13462,6 @@
 			(layer "F.CrtYd")
 			(uuid "fce13d6a-d316-4cbb-873f-050e05874abf")
 		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end 1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "49792fd0-2088-4b13-b2b5-9750ab67297c")
-		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end -1.8 -3.2)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "90bed417-c0ee-4ee9-80dc-c201ac78621c")
-		)
-		(fp_line
-			(start 1.8 -6.3)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "8c67020f-9c47-486c-9534-004103dc6712")
-		)
-		(fp_line
-			(start -1.8 -3.2)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "7c26ac01-9bd0-4c5c-b6bc-0238a5f4f499")
-		)
 		(pad "" np_thru_hole circle
 			(at -5.08 0 180)
 			(size 1.9 1.9)
@@ -15344,7 +13516,7 @@
 			(uuid "576c2f52-c629-4b08-9f9e-41cf8992d8c7")
 		)
 		(embedded_fonts no)
-		(model "/Users/foostan/go/src/github.com/foostan/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
+		(model "${KIPRJMOD}/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
 			(offset
 				(xyz 1.3 7.6 1.6)
 			)
@@ -15388,7 +13560,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 180)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "99058c85-0ad1-4e61-98f8-6a31b77dfcab")
@@ -15399,7 +13571,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 0 0 180)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a4b30cf8-7b23-49d6-9be6-deacdb6cbd96")
@@ -15412,12 +13584,6 @@
 		(path "/089db7cd-2934-428b-a62a-55e0735649ba/ebfee43d-6ba0-48a0-85f8-ff6ef3d760ec")
 		(sheetname "/left/")
 		(sheetfile "left.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -15517,46 +13683,6 @@
 			(layer "F.CrtYd")
 			(uuid "8280b697-cb75-4af1-8bea-0eb594e5256e")
 		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end 1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "37687c0a-c626-4694-bc50-6f846074343d")
-		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end -1.8 -3.2)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "30b14f91-ab97-454b-871a-870dd3446cbb")
-		)
-		(fp_line
-			(start 1.8 -6.3)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "42e3cfe7-1a2e-4afd-adb0-c7c508529e56")
-		)
-		(fp_line
-			(start -1.8 -3.2)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "191414c8-49cb-4bcc-934a-283d2e16f393")
-		)
 		(pad "" np_thru_hole circle
 			(at -5.08 0 180)
 			(size 1.9 1.9)
@@ -15611,7 +13737,7 @@
 			(uuid "ebc7aad1-f754-42dd-bf1e-935c43142b66")
 		)
 		(embedded_fonts no)
-		(model "/Users/foostan/go/src/github.com/foostan/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
+		(model "${KIPRJMOD}/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
 			(offset
 				(xyz 1.3 7.6 1.6)
 			)
@@ -15679,12 +13805,6 @@
 		(path "/50d96a5e-3d25-4129-9495-15388c76587f/8ac22dd0-7df3-405a-8822-0b0e489622dc")
 		(sheetname "/right/")
 		(sheetfile "right.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -15784,46 +13904,6 @@
 			(layer "F.CrtYd")
 			(uuid "560ebed8-ac08-4803-8295-dcdfe2d69ef4")
 		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end 1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "13e94a47-ebc9-46b5-a00d-e500f843c117")
-		)
-		(fp_line
-			(start 1.8 -3.2)
-			(end -1.8 -3.2)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "484bcae0-65e5-4469-bd8e-f50b86f9fd8e")
-		)
-		(fp_line
-			(start 1.8 -6.3)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "f4bb2c5c-b9fd-4ade-a2e9-47d61b6bf1c6")
-		)
-		(fp_line
-			(start -1.8 -3.2)
-			(end -1.8 -6.3)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.Fab")
-			(uuid "e90628c2-fcbe-4be6-a458-65fbc931b74f")
-		)
 		(pad "" np_thru_hole circle
 			(at -5.08 0 180)
 			(size 1.9 1.9)
@@ -15878,7 +13958,7 @@
 			(uuid "318c609a-accc-4a08-b310-a66e0e2002e2")
 		)
 		(embedded_fonts no)
-		(model "/Users/foostan/go/src/github.com/foostan/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
+		(model "${KIPRJMOD}/kbd/kicad-packages3D/kbd.3dshapes/kailh_hotswap_socket.step"
 			(offset
 				(xyz 1.3 7.6 1.6)
 			)
