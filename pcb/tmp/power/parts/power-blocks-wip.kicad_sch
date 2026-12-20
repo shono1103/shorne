@@ -1,0 +1,707 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "bdc7e25d-4266-47ea-b1ed-ab690edcd8ef")
+	(paper "A4")
+	(title_block
+		(title "Power WIP - block overview")
+		(date "2026-12-20")
+		(rev "WIP")
+		(comment 1 "NOT FOR FABRICATION - unverified candidates")
+	)
+	(lib_symbols)
+	(text "POWER CONCEPT WIP - NOT FOR FABRICATION"
+		(exclude_from_sim no)
+		(at 148.844 24.384 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+		)
+		(uuid "66ac265e-53dc-44f0-87c7-3abab5ca9ec1")
+	)
+	(text "RAYTAC vK p42 INTERFACE REFERENCE - NOT WIRED\nNORMAL MODE: VDD28 SHORT VDDH30; 10uF TO GND\nDCCH31 OPEN; VBUS32 5V / 10uF SEPARATE\nMAIN MAX <3.6V: PFM PEAK / OFF / USB PATH TBD\nMUX OUTPUT IS UNSWITCHED CONCEPT ONLY"
+		(exclude_from_sim no)
+		(at 20.32 165.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a731e7f3-1750-4c0a-ba48-26dcc2c70228")
+	)
+	(text "ブロック間のネットがインターフェース。各ブロックの中身は個別シートを参照。\n1・3 は未設計、6 のスライドスイッチは未設計、9 は未統合の比較候補。"
+		(exclude_from_sim no)
+		(at 20.32 30.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "055d195e-5074-461b-aee7-a30ee2083fbe")
+	)
+	(text "-> module VDD (not connected)"
+		(exclude_from_sim no)
+		(at 256.54 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f173c1b0-3e41-45bc-8284-2d0c37b6beba")
+	)
+	(text "-> module VBUS (not connected)"
+		(exclude_from_sim no)
+		(at 256.54 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ea168455-cf52-46aa-bc26-b6872d49627e")
+	)
+	(sheet
+		(at 20.32 40.64)
+		(size 35.56 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "4203b1b4-bcaf-4cca-af08-139871613159")
+		(property "Sheetname" "1 Battery input"
+			(at 20.32 39.9284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power-blocks-1-battery-input.kicad_sch"
+			(at 20.32 61.5446 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "BAT_AA_RAW" output
+			(at 55.88 50.8 0)
+			(uuid "f2df111b-1ea9-458d-a540-f04d3f05e3a5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "power-blocks-wip"
+				(path "/bdc7e25d-4266-47ea-b1ed-ab690edcd8ef"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 76.2 40.64)
+		(size 40.64 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "b971cb6e-367c-48d5-b9bc-c08dea27ee98")
+		(property "Sheetname" "2 Battery boost"
+			(at 76.2 39.9284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power-blocks-2-battery-boost.kicad_sch"
+			(at 76.2 61.5446 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "BAT_AA_RAW" input
+			(at 76.2 50.8 180)
+			(uuid "d0f7aedc-5804-4f95-956e-fabac94d7147")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BAT_BOOST" output
+			(at 116.84 50.8 0)
+			(uuid "add595c4-fcb2-467a-9e09-7a05e2768b02")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "power-blocks-wip"
+				(path "/bdc7e25d-4266-47ea-b1ed-ab690edcd8ef"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 20.32 111.76)
+		(size 35.56 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "4c327ccd-1d44-4f92-88c5-6a3cab702a06")
+		(property "Sheetname" "3 USB input"
+			(at 20.32 111.0484 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power-blocks-3-usb-input.kicad_sch"
+			(at 20.32 132.6646 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "USB_5V_TBD" output
+			(at 55.88 121.92 0)
+			(uuid "ebef3c60-d133-44e2-b37f-b4f62ebf09c4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "power-blocks-wip"
+				(path "/bdc7e25d-4266-47ea-b1ed-ab690edcd8ef"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 76.2 111.76)
+		(size 40.64 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "1a39e13a-c416-40cb-80d1-c2aeb9997fd6")
+		(property "Sheetname" "4 USB LDO"
+			(at 76.2 111.0484 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power-blocks-4-usb-ldo.kicad_sch"
+			(at 76.2 132.6646 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "USB_5V_TBD" input
+			(at 76.2 121.92 180)
+			(uuid "e15568b0-957e-4cea-9d95-1c579792b648")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_3V3_TBD" output
+			(at 116.84 121.92 0)
+			(uuid "c179e2a1-b66a-4032-9354-cb1b6a94ce52")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "power-blocks-wip"
+				(path "/bdc7e25d-4266-47ea-b1ed-ab690edcd8ef"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 142.24 40.64)
+		(size 40.64 45.72)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "6c981d18-3031-4024-a565-686a86bca9ac")
+		(property "Sheetname" "5 Power mux"
+			(at 142.24 39.9284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power-blocks-5-power-mux.kicad_sch"
+			(at 142.24 86.9446 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "BAT_BOOST" input
+			(at 142.24 50.8 180)
+			(uuid "6e6a876d-9683-4be2-916c-a08ca3d306c9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_3V3_TBD" input
+			(at 142.24 76.2 180)
+			(uuid "d4c0efd5-84a7-467e-8141-0860f568cde9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MAIN_3V3_TBD" output
+			(at 182.88 50.8 0)
+			(uuid "7649f8e5-ce7f-4a1f-923e-46a7008ec2c3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "power-blocks-wip"
+				(path "/bdc7e25d-4266-47ea-b1ed-ab690edcd8ef"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 208.28 40.64)
+		(size 45.72 45.72)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "abb57caf-c43f-4f06-a02a-1435cc041d2f")
+		(property "Sheetname" "6 Load switch and VBUS"
+			(at 208.28 39.9284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power-blocks-6-load-switch-vbus.kicad_sch"
+			(at 208.28 86.9446 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "MAIN_3V3_TBD" input
+			(at 208.28 50.8 180)
+			(uuid "60f4b13c-21ab-47e8-8074-20600c4dc03a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_5V_TBD" input
+			(at 208.28 76.2 180)
+			(uuid "24fa8873-f46c-409b-ac32-0e85d24ac2a8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MAIN_SW_TBD" output
+			(at 254 50.8 0)
+			(uuid "97ea2476-f133-481a-b4e6-96629e36f37e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VBUS_MCU_TBD" output
+			(at 254 76.2 0)
+			(uuid "744b28d2-4664-459e-90d1-a43dc554296f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "power-blocks-wip"
+				(path "/bdc7e25d-4266-47ea-b1ed-ab690edcd8ef"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 208.28 111.76)
+		(size 45.72 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "9403b396-d731-4192-82e8-eab125e70afc")
+		(property "Sheetname" "9 Candidates (isolated)"
+			(at 208.28 111.0484 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power-blocks-9-candidates.kicad_sch"
+			(at 208.28 132.6646 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "power-blocks-wip"
+				(path "/bdc7e25d-4266-47ea-b1ed-ab690edcd8ef"
+					(page "8")
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 55.88 50.8) (xy 76.2 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e778a94-23f6-452d-93fb-f8462907b6d7")
+	)
+	(wire
+		(pts
+			(xy 116.84 50.8) (xy 142.24 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "037bdb10-f5e2-41a8-9061-8919b5a76c58")
+	)
+	(wire
+		(pts
+			(xy 182.88 50.8) (xy 208.28 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6448a21-dd62-4ac7-92e9-ff228c2251d5")
+	)
+	(wire
+		(pts
+			(xy 55.88 121.92) (xy 66.04 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f5655db-7b40-460e-a94d-6e915382b083")
+	)
+	(wire
+		(pts
+			(xy 66.04 121.92) (xy 76.2 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be2b1c92-cf15-4050-afdf-3937c87fb75f")
+	)
+	(wire
+		(pts
+			(xy 66.04 121.92) (xy 66.04 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18b91a55-282a-43cf-9f10-d71e93ab00fe")
+	)
+	(wire
+		(pts
+			(xy 66.04 147.32) (xy 195.58 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c14ecfc-2627-405d-b96f-c16e2b008e96")
+	)
+	(wire
+		(pts
+			(xy 195.58 147.32) (xy 195.58 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f757026-1ef9-4f37-98a0-7f23f3ce8cb0")
+	)
+	(wire
+		(pts
+			(xy 195.58 76.2) (xy 208.28 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27337f21-9960-4378-81c4-2f7096b1b70e")
+	)
+	(wire
+		(pts
+			(xy 116.84 121.92) (xy 129.54 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b090d993-1ea5-44fc-a6cb-c5ea41881feb")
+	)
+	(wire
+		(pts
+			(xy 129.54 121.92) (xy 129.54 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "115a4b2f-c4c3-4828-a7f3-91777953e23e")
+	)
+	(wire
+		(pts
+			(xy 129.54 76.2) (xy 142.24 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01821dd3-e49a-4783-a8cf-83b6a2b2ce5c")
+	)
+	(wire
+		(pts
+			(xy 254 50.8) (xy 264.16 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb91e562-92e0-4461-b74e-9fb17d7401ac")
+	)
+	(wire
+		(pts
+			(xy 254 76.2) (xy 264.16 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b85a4eb-68b1-40f6-b21f-fd71f57581c6")
+	)
+	(junction
+		(at 66.04 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c579cb08-c133-4f81-bc7e-aa5a30c44391")
+	)
+	(label "BAT_AA_RAW"
+		(at 58.42 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "266d1c4d-7437-46b1-bc97-6a269e7063c0")
+	)
+	(label "BAT_BOOST"
+		(at 119.38 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cc81317d-0583-4d5a-83fc-06ef4347ee96")
+	)
+	(label "MAIN_3V3_TBD"
+		(at 185.42 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4034b5ff-7a27-4660-aa44-36b0abbdfdb4")
+	)
+	(label "USB_5V_TBD"
+		(at 78.74 147.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6ed31962-71f5-4b55-ac94-faf51dbfe9bd")
+	)
+	(label "USB_3V3_TBD"
+		(at 118.11 121.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "def09d93-c8b3-4edc-a3ec-7c6b1202c935")
+	)
+	(label "MAIN_SW_TBD"
+		(at 256.54 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2a4c0d12-9544-4b1e-b5f5-8988acbdf00b")
+	)
+	(label "VBUS_MCU_TBD"
+		(at 256.54 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d5ba9398-12e8-462e-9eca-bb4915e3a84a")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
