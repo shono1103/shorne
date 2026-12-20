@@ -1,0 +1,141 @@
+** Drc report for power-circuit-wip.kicad_pcb **
+** Created on 2026-12-19T17:33:21 **
+** Report includes: Errors, Warnings **
+
+** Found 10 DRC violations **
+[invalid_outline]: 基板外形が異常な形状 (Edge.Cutsのレイヤーに基板外形がありません)
+    Local override; error
+    @(0.0000 mm, 0.0000 mm): プリント基板
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(153.2373 mm, 90.9775 mm): セグメント of R1 、F.Silkscreen 上
+    @(153.0000 mm, 90.5000 mm): L1のリファレンスフィールド
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(150.1250 mm, 89.6200 mm): セグメント of U1 、F.Silkscreen 上
+    @(149.0050 mm, 90.0800 mm): U2のリファレンスフィールド
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(139.6650 mm, 91.5850 mm): セグメント of U4 、F.Silkscreen 上
+    @(140.4550 mm, 92.0750 mm): Q1のリファレンスフィールド
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.4550 mm, 92.0750 mm): Q1のリファレンスフィールド
+    @(141.4850 mm, 91.5850 mm): セグメント of U4 、F.Silkscreen 上
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.5750 mm, 87.6250 mm): U4のリファレンスフィールド
+    @(141.4850 mm, 86.9600 mm): セグメント of U3 、F.Silkscreen 上
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(153.0000 mm, 90.5000 mm): L1のリファレンスフィールド
+    @(153.8250 mm, 91.5000 mm): パッド 1 [/BAT_AA_RAW] - R1 ( F.Cu 上)
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(146.0000 mm, 89.9300 mm): C2のリファレンスフィールド
+    @(145.2250 mm, 90.5000 mm): パッド 2 [GND] - C3 ( F.Cu 上)
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(146.0000 mm, 89.9300 mm): C2のリファレンスフィールド
+    @(146.7750 mm, 90.5000 mm): パッド 1 [/BAT_BOOST] - C3 ( F.Cu 上)
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(149.0150 mm, 86.5600 mm): U1のリファレンスフィールド
+    @(150.0000 mm, 85.7750 mm): パッド 1 [/BAT_AA_RAW] - C1 ( F.Cu 上)
+
+** Found 21 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(149.9025 mm, 89.1600 mm): パッド 4 [/BOOST_EN_TBD] - U1 ( F.Cu 上)
+    @(152.1750 mm, 91.5000 mm): パッド 2 [/BOOST_EN_TBD] - R1 ( F.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(139.4375 mm, 84.4500 mm): パッド 1 [/USB_5V_TBD] - U3 ( F.Cu 上)
+    @(139.4375 mm, 86.3500 mm): パッド 3 [/USB_5V_TBD] - U3 ( F.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(139.5175 mm, 93.5250 mm): パッド 1 [/USB_5V_TBD] - Q1 ( F.Cu 上)
+    @(141.7125 mm, 90.9750 mm): パッド 4 [/USB_5V_TBD] - U4 ( F.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(141.7125 mm, 89.0750 mm): パッド 6 [/USB_5V_TBD] - U4 ( F.Cu 上)
+    @(139.4375 mm, 86.3500 mm): パッド 3 [/USB_5V_TBD] - U3 ( F.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(141.7125 mm, 90.9750 mm): パッド 4 [/USB_5V_TBD] - U4 ( F.Cu 上)
+    @(141.7125 mm, 89.0750 mm): パッド 6 [/USB_5V_TBD] - U4 ( F.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(141.7125 mm, 84.4500 mm): パッド 5 [/USB_3V3_TBD] - U3 ( F.Cu 上)
+    @(148.2650 mm, 92.5300 mm): パッド 3 [/USB_3V3_TBD] - U2 ( F.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(148.2650 mm, 92.5300 mm): パッド 3 [/USB_3V3_TBD] - U2 ( F.Cu 上)
+    @(149.7450 mm, 93.0300 mm): パッド 5 [/USB_3V3_TBD] - U2 ( F.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(139.4375 mm, 85.4000 mm): パッド 2 [GND] - U3 ( F.Cu 上)
+    @(139.4375 mm, 90.0250 mm): パッド 2 [GND] - U4 ( F.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(139.4375 mm, 90.0250 mm): パッド 2 [GND] - U4 ( F.Cu 上)
+    @(141.7125 mm, 90.0250 mm): パッド 5 [GND] - U4 ( F.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(141.7125 mm, 90.0250 mm): パッド 5 [GND] - U4 ( F.Cu 上)
+    @(145.2250 mm, 90.5000 mm): パッド 2 [GND] - C3 ( F.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(145.2250 mm, 88.5000 mm): パッド 2 [GND] - C2 ( F.Cu 上)
+    @(148.1275 mm, 87.8600 mm): パッド 1 [GND] - U1 ( F.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(145.2250 mm, 90.5000 mm): パッド 2 [GND] - C3 ( F.Cu 上)
+    @(145.2250 mm, 88.5000 mm): パッド 2 [GND] - C2 ( F.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(148.1275 mm, 89.1600 mm): パッド 3 [GND] - U1 ( F.Cu 上)
+    @(149.0150 mm, 88.5100 mm): パッド 7 [GND] - U1 ( F.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(148.1275 mm, 89.1600 mm): パッド 3 [GND] - U1 ( F.Cu 上)
+    @(148.2650 mm, 91.5300 mm): パッド 1 [GND] - U2 ( F.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(149.0150 mm, 88.5100 mm): パッド 7 [GND] - U1 ( F.Cu 上)
+    @(148.1275 mm, 87.8600 mm): パッド 1 [GND] - U1 ( F.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(150.0000 mm, 84.2250 mm): パッド 2 [GND] - C1 ( F.Cu 上)
+    @(148.1275 mm, 87.8600 mm): パッド 1 [GND] - U1 ( F.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(148.2650 mm, 92.0300 mm): パッド 2 [/MAIN_3V3_TBD] - U2 ( F.Cu 上)
+    @(149.7450 mm, 92.0300 mm): パッド 7 [/MAIN_3V3_TBD] - U2 ( F.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(146.7750 mm, 88.5000 mm): パッド 1 [/BAT_BOOST] - C2 ( F.Cu 上)
+    @(146.7750 mm, 90.5000 mm): パッド 1 [/BAT_BOOST] - C3 ( F.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(146.7750 mm, 90.5000 mm): パッド 1 [/BAT_BOOST] - C3 ( F.Cu 上)
+    @(149.7450 mm, 92.5300 mm): パッド 6 [/BAT_BOOST] - U2 ( F.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(148.1275 mm, 88.5100 mm): パッド 2 [/BAT_BOOST] - U1 ( F.Cu 上)
+    @(146.7750 mm, 88.5000 mm): パッド 1 [/BAT_BOOST] - C2 ( F.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(139.4375 mm, 90.9750 mm): パッド 3 [/U4_ON_TBD] - U4 ( F.Cu 上)
+    @(139.5175 mm, 95.4250 mm): パッド 2 [/U4_ON_TBD] - Q1 ( F.Cu 上)
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

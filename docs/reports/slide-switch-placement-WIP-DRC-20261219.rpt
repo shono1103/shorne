@@ -1,0 +1,577 @@
+** Drc report for corne-cherry.kicad_pcb **
+** Created on 2026-12-19T17:50:38 **
+** Report includes: Errors, Warnings **
+
+** Found 101 DRC violations **
+[hole_clearance]: 穴のクリアランス違反 (基板の設定の穴の制約 クリアランス 0.2500 mm; 現状 0.1944 mm)
+    Rule: 基板の設定の穴の制約; error
+    @(-12.1800 mm, -3.2000 mm): パッド B12 [<no net>] - J100 ( B.Cu 上)
+    @(-11.1050 mm, -2.8900 mm): J100のNPTHパッド
+[hole_clearance]: 穴のクリアランス違反 (基板の設定の穴の制約 クリアランス 0.2500 mm; 現状 0.1944 mm)
+    Rule: 基板の設定の穴の制約; error
+    @(-12.1800 mm, 3.2000 mm): パッド A12 [<no net>] - J100 ( B.Cu 上)
+    @(-11.1050 mm, 2.8900 mm): J100のNPTHパッド
+[hole_clearance]: 穴のクリアランス違反 (基板の設定の穴の制約 クリアランス 0.2500 mm; 現状 0.1944 mm)
+    Rule: 基板の設定の穴の制約; error
+    @(-12.1800 mm, -3.2000 mm): パッド A1 [<no net>] - J100 ( B.Cu 上)
+    @(-11.1050 mm, -2.8900 mm): J100のNPTHパッド
+[clearance]: クリアランス違反 ( クリアランス 0.1900 mm; 現状 0.0000 mm)
+    Local override; error
+    @(-12.1800 mm, -3.2000 mm): パッド A1 [<no net>] - J100 ( B.Cu 上)
+    @(-12.1800 mm, -3.2000 mm): パッド B12 [<no net>] - J100 ( B.Cu 上)
+[clearance]: クリアランス違反 ( クリアランス 0.1900 mm; 現状 0.0000 mm)
+    Local override; error
+    @(-12.1800 mm, -2.4000 mm): パッド A4 [<no net>] - J100 ( B.Cu 上)
+    @(-12.1800 mm, -2.4000 mm): パッド B9 [<no net>] - J100 ( B.Cu 上)
+[hole_clearance]: 穴のクリアランス違反 (基板の設定の穴の制約 クリアランス 0.2500 mm; 現状 0.1944 mm)
+    Rule: 基板の設定の穴の制約; error
+    @(12.1800 mm, 3.2000 mm): パッド B12 [<no net>] - J101 ( B.Cu 上)
+    @(11.1050 mm, 2.8900 mm): J101のNPTHパッド
+[hole_clearance]: 穴のクリアランス違反 (基板の設定の穴の制約 クリアランス 0.2500 mm; 現状 0.1944 mm)
+    Rule: 基板の設定の穴の制約; error
+    @(12.1800 mm, -3.2000 mm): パッド A12 [<no net>] - J101 ( B.Cu 上)
+    @(11.1050 mm, -2.8900 mm): J101のNPTHパッド
+[hole_clearance]: 穴のクリアランス違反 (基板の設定の穴の制約 クリアランス 0.2500 mm; 現状 0.1944 mm)
+    Rule: 基板の設定の穴の制約; error
+    @(12.1800 mm, -3.2000 mm): パッド B1 [<no net>] - J101 ( B.Cu 上)
+    @(11.1050 mm, -2.8900 mm): J101のNPTHパッド
+[hole_clearance]: 穴のクリアランス違反 (基板の設定の穴の制約 クリアランス 0.2500 mm; 現状 0.1944 mm)
+    Rule: 基板の設定の穴の制約; error
+    @(12.1800 mm, 3.2000 mm): パッド A1 [<no net>] - J101 ( B.Cu 上)
+    @(11.1050 mm, 2.8900 mm): J101のNPTHパッド
+[hole_clearance]: 穴のクリアランス違反 (基板の設定の穴の制約 クリアランス 0.2500 mm; 現状 0.1944 mm)
+    Rule: 基板の設定の穴の制約; error
+    @(-12.1800 mm, 3.2000 mm): パッド B1 [<no net>] - J100 ( B.Cu 上)
+    @(-11.1050 mm, 2.8900 mm): J100のNPTHパッド
+[clearance]: クリアランス違反 ( クリアランス 0.1900 mm; 現状 0.0000 mm)
+    Local override; error
+    @(12.1800 mm, 3.2000 mm): パッド A1 [<no net>] - J101 ( B.Cu 上)
+    @(12.1800 mm, 3.2000 mm): パッド B12 [<no net>] - J101 ( B.Cu 上)
+[clearance]: クリアランス違反 ( クリアランス 0.1900 mm; 現状 0.0000 mm)
+    Local override; error
+    @(-12.1800 mm, 3.2000 mm): パッド B1 [<no net>] - J100 ( B.Cu 上)
+    @(-12.1800 mm, 3.2000 mm): パッド A12 [<no net>] - J100 ( B.Cu 上)
+[clearance]: クリアランス違反 ( クリアランス 0.1900 mm; 現状 0.0000 mm)
+    Local override; error
+    @(12.1800 mm, 2.4000 mm): パッド A4 [<no net>] - J101 ( B.Cu 上)
+    @(12.1800 mm, 2.4000 mm): パッド B9 [<no net>] - J101 ( B.Cu 上)
+[clearance]: クリアランス違反 ( クリアランス 0.1900 mm; 現状 0.0000 mm)
+    Local override; error
+    @(-12.1800 mm, 2.4000 mm): パッド B4 [<no net>] - J100 ( B.Cu 上)
+    @(-12.1800 mm, 2.4000 mm): パッド A9 [<no net>] - J100 ( B.Cu 上)
+[clearance]: クリアランス違反 ( クリアランス 0.1900 mm; 現状 0.0000 mm)
+    Local override; error
+    @(12.1800 mm, -3.2000 mm): パッド A12 [<no net>] - J101 ( B.Cu 上)
+    @(12.1800 mm, -3.2000 mm): パッド B1 [<no net>] - J101 ( B.Cu 上)
+[clearance]: クリアランス違反 ( クリアランス 0.1900 mm; 現状 0.0000 mm)
+    Local override; error
+    @(12.1800 mm, -2.4000 mm): パッド B4 [<no net>] - J101 ( B.Cu 上)
+    @(12.1800 mm, -2.4000 mm): パッド A9 [<no net>] - J101 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(-12.1800 mm, -0.7500 mm): パッド B7 [<no net>] - J100 ( B.Cu 上)
+    @(-12.1800 mm, -1.2500 mm): パッド A5 [<no net>] - J100 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(-12.1800 mm, -0.7500 mm): パッド B7 [<no net>] - J100 ( B.Cu 上)
+    @(-12.1800 mm, -0.2500 mm): パッド A6 [<no net>] - J100 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(-12.1800 mm, -1.7500 mm): パッド B8 [<no net>] - J100 ( B.Cu 上)
+    @(-12.1800 mm, -1.2500 mm): パッド A5 [<no net>] - J100 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(11.1050 mm, 2.8900 mm): J101のNPTHパッド
+    @(12.1800 mm, 2.4000 mm): パッド A4 [<no net>] - J101 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(-12.1800 mm, -1.7500 mm): パッド B8 [<no net>] - J100 ( B.Cu 上)
+    @(-12.1800 mm, -2.4000 mm): パッド A4 [<no net>] - J100 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(11.1050 mm, 2.8900 mm): J101のNPTHパッド
+    @(12.1800 mm, 2.4000 mm): パッド B9 [<no net>] - J101 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(11.1050 mm, 2.8900 mm): J101のNPTHパッド
+    @(12.1800 mm, 3.2000 mm): パッド A1 [<no net>] - J101 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(11.1050 mm, 2.8900 mm): J101のNPTHパッド
+    @(12.1800 mm, 3.2000 mm): パッド B12 [<no net>] - J101 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(-12.1800 mm, -1.7500 mm): パッド B8 [<no net>] - J100 ( B.Cu 上)
+    @(-12.1800 mm, -2.4000 mm): パッド B9 [<no net>] - J100 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(11.1050 mm, -2.8900 mm): J101のNPTHパッド
+    @(12.1800 mm, -2.4000 mm): パッド A9 [<no net>] - J101 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(-12.1800 mm, -2.4000 mm): パッド B9 [<no net>] - J100 ( B.Cu 上)
+    @(-12.1800 mm, -2.4000 mm): パッド A4 [<no net>] - J100 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(11.1050 mm, -2.8900 mm): J101のNPTHパッド
+    @(12.1800 mm, -3.2000 mm): パッド A12 [<no net>] - J101 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(-12.1800 mm, -2.4000 mm): パッド B9 [<no net>] - J100 ( B.Cu 上)
+    @(-12.1800 mm, -3.2000 mm): パッド A1 [<no net>] - J100 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(11.1050 mm, -2.8900 mm): J101のNPTHパッド
+    @(12.1800 mm, -2.4000 mm): パッド B4 [<no net>] - J101 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(-12.1800 mm, -2.4000 mm): パッド B9 [<no net>] - J100 ( B.Cu 上)
+    @(-12.1800 mm, -3.2000 mm): パッド B12 [<no net>] - J100 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(11.1050 mm, -2.8900 mm): J101のNPTHパッド
+    @(12.1800 mm, -3.2000 mm): パッド B1 [<no net>] - J101 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(-12.1800 mm, -3.2000 mm): パッド B12 [<no net>] - J100 ( B.Cu 上)
+    @(-12.1800 mm, -2.4000 mm): パッド A4 [<no net>] - J100 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(-12.1800 mm, -3.2000 mm): パッド B12 [<no net>] - J100 ( B.Cu 上)
+    @(-12.1800 mm, -3.2000 mm): パッド A1 [<no net>] - J100 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(-12.1800 mm, -3.2000 mm): パッド B12 [<no net>] - J100 ( B.Cu 上)
+    @(-11.6050 mm, -4.3200 mm): PTHパッド SH [<no net>] (J100)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(-11.6050 mm, -4.3200 mm): PTHパッド SH [<no net>] (J100)
+    @(-12.1800 mm, -3.2000 mm): パッド A1 [<no net>] - J100 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(-11.6050 mm, 4.3200 mm): PTHパッド SH [<no net>] (J100)
+    @(-12.1800 mm, 3.2000 mm): パッド A12 [<no net>] - J100 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(12.1800 mm, 3.2000 mm): パッド A1 [<no net>] - J101 ( B.Cu 上)
+    @(12.1800 mm, 2.4000 mm): パッド A4 [<no net>] - J101 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(-11.6050 mm, 4.3200 mm): PTHパッド SH [<no net>] (J100)
+    @(-12.1800 mm, 3.2000 mm): パッド B1 [<no net>] - J100 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(12.1800 mm, 3.2000 mm): パッド A1 [<no net>] - J101 ( B.Cu 上)
+    @(12.1800 mm, 2.4000 mm): パッド B9 [<no net>] - J101 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(12.1800 mm, 3.2000 mm): パッド A1 [<no net>] - J101 ( B.Cu 上)
+    @(12.1800 mm, 3.2000 mm): パッド B12 [<no net>] - J101 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(12.1800 mm, 3.2000 mm): パッド A1 [<no net>] - J101 ( B.Cu 上)
+    @(11.6050 mm, 4.3200 mm): PTHパッド SH [<no net>] (J101)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(12.1800 mm, 2.4000 mm): パッド A4 [<no net>] - J101 ( B.Cu 上)
+    @(12.1800 mm, 1.7500 mm): パッド B8 [<no net>] - J101 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(12.1800 mm, 2.4000 mm): パッド A4 [<no net>] - J101 ( B.Cu 上)
+    @(12.1800 mm, 2.4000 mm): パッド B9 [<no net>] - J101 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(12.1800 mm, 2.4000 mm): パッド A4 [<no net>] - J101 ( B.Cu 上)
+    @(12.1800 mm, 3.2000 mm): パッド B12 [<no net>] - J101 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(12.1800 mm, 1.2500 mm): パッド A5 [<no net>] - J101 ( B.Cu 上)
+    @(12.1800 mm, 0.7500 mm): パッド B7 [<no net>] - J101 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(12.1800 mm, 1.2500 mm): パッド A5 [<no net>] - J101 ( B.Cu 上)
+    @(12.1800 mm, 1.7500 mm): パッド B8 [<no net>] - J101 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(12.1800 mm, 0.2500 mm): パッド A6 [<no net>] - J101 ( B.Cu 上)
+    @(12.1800 mm, 0.7500 mm): パッド B7 [<no net>] - J101 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(12.1800 mm, 0.2500 mm): パッド A6 [<no net>] - J101 ( B.Cu 上)
+    @(12.1800 mm, -0.2500 mm): パッド A7 [<no net>] - J101 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(12.1800 mm, -0.2500 mm): パッド A7 [<no net>] - J101 ( B.Cu 上)
+    @(12.1800 mm, -0.7500 mm): パッド B6 [<no net>] - J101 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(12.1800 mm, -1.2500 mm): パッド A8 [<no net>] - J101 ( B.Cu 上)
+    @(12.1800 mm, -0.7500 mm): パッド B6 [<no net>] - J101 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(12.1800 mm, -1.2500 mm): パッド A8 [<no net>] - J101 ( B.Cu 上)
+    @(12.1800 mm, -1.7500 mm): パッド B5 [<no net>] - J101 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(12.1800 mm, -2.4000 mm): パッド A9 [<no net>] - J101 ( B.Cu 上)
+    @(12.1800 mm, -3.2000 mm): パッド A12 [<no net>] - J101 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(12.1800 mm, -2.4000 mm): パッド A9 [<no net>] - J101 ( B.Cu 上)
+    @(12.1800 mm, -3.2000 mm): パッド B1 [<no net>] - J101 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(12.1800 mm, -2.4000 mm): パッド A9 [<no net>] - J101 ( B.Cu 上)
+    @(12.1800 mm, -2.4000 mm): パッド B4 [<no net>] - J101 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(12.1800 mm, -2.4000 mm): パッド A9 [<no net>] - J101 ( B.Cu 上)
+    @(12.1800 mm, -1.7500 mm): パッド B5 [<no net>] - J101 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(12.1800 mm, -3.2000 mm): パッド A12 [<no net>] - J101 ( B.Cu 上)
+    @(11.6050 mm, -4.3200 mm): PTHパッド SH [<no net>] (J101)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(12.1800 mm, -3.2000 mm): パッド A12 [<no net>] - J101 ( B.Cu 上)
+    @(12.1800 mm, -3.2000 mm): パッド B1 [<no net>] - J101 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(12.1800 mm, -3.2000 mm): パッド A12 [<no net>] - J101 ( B.Cu 上)
+    @(12.1800 mm, -2.4000 mm): パッド B4 [<no net>] - J101 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(12.1800 mm, -3.2000 mm): パッド B1 [<no net>] - J101 ( B.Cu 上)
+    @(11.6050 mm, -4.3200 mm): PTHパッド SH [<no net>] (J101)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(12.1800 mm, -3.2000 mm): パッド B1 [<no net>] - J101 ( B.Cu 上)
+    @(12.1800 mm, -2.4000 mm): パッド B4 [<no net>] - J101 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(12.1800 mm, -2.4000 mm): パッド B4 [<no net>] - J101 ( B.Cu 上)
+    @(12.1800 mm, -1.7500 mm): パッド B5 [<no net>] - J101 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(12.1800 mm, 1.7500 mm): パッド B8 [<no net>] - J101 ( B.Cu 上)
+    @(12.1800 mm, 2.4000 mm): パッド B9 [<no net>] - J101 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(12.1800 mm, 2.4000 mm): パッド B9 [<no net>] - J101 ( B.Cu 上)
+    @(12.1800 mm, 3.2000 mm): パッド B12 [<no net>] - J101 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(12.1800 mm, 3.2000 mm): パッド B12 [<no net>] - J101 ( B.Cu 上)
+    @(11.6050 mm, 4.3200 mm): PTHパッド SH [<no net>] (J101)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(-11.1050 mm, -2.8900 mm): J100のNPTHパッド
+    @(-12.1800 mm, -2.4000 mm): パッド A4 [<no net>] - J100 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(-11.1050 mm, -2.8900 mm): J100のNPTHパッド
+    @(-12.1800 mm, -2.4000 mm): パッド B9 [<no net>] - J100 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(-11.1050 mm, -2.8900 mm): J100のNPTHパッド
+    @(-12.1800 mm, -3.2000 mm): パッド A1 [<no net>] - J100 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(-11.1050 mm, -2.8900 mm): J100のNPTHパッド
+    @(-12.1800 mm, -3.2000 mm): パッド B12 [<no net>] - J100 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(-11.1050 mm, 2.8900 mm): J100のNPTHパッド
+    @(-12.1800 mm, 2.4000 mm): パッド A9 [<no net>] - J100 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(-11.1050 mm, 2.8900 mm): J100のNPTHパッド
+    @(-12.1800 mm, 3.2000 mm): パッド A12 [<no net>] - J100 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(-11.1050 mm, 2.8900 mm): J100のNPTHパッド
+    @(-12.1800 mm, 2.4000 mm): パッド B4 [<no net>] - J100 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(-11.1050 mm, 2.8900 mm): J100のNPTHパッド
+    @(-12.1800 mm, 3.2000 mm): パッド B1 [<no net>] - J100 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(-12.1800 mm, -3.2000 mm): パッド A1 [<no net>] - J100 ( B.Cu 上)
+    @(-12.1800 mm, -2.4000 mm): パッド A4 [<no net>] - J100 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(-12.1800 mm, -0.2500 mm): パッド A6 [<no net>] - J100 ( B.Cu 上)
+    @(-12.1800 mm, 0.2500 mm): パッド A7 [<no net>] - J100 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(-12.1800 mm, 0.2500 mm): パッド A7 [<no net>] - J100 ( B.Cu 上)
+    @(-12.1800 mm, 0.7500 mm): パッド B6 [<no net>] - J100 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(-12.1800 mm, 1.2500 mm): パッド A8 [<no net>] - J100 ( B.Cu 上)
+    @(-12.1800 mm, 0.7500 mm): パッド B6 [<no net>] - J100 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(-12.1800 mm, 1.2500 mm): パッド A8 [<no net>] - J100 ( B.Cu 上)
+    @(-12.1800 mm, 1.7500 mm): パッド B5 [<no net>] - J100 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(-12.1800 mm, 2.4000 mm): パッド A9 [<no net>] - J100 ( B.Cu 上)
+    @(-12.1800 mm, 3.2000 mm): パッド A12 [<no net>] - J100 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(-12.1800 mm, 2.4000 mm): パッド A9 [<no net>] - J100 ( B.Cu 上)
+    @(-12.1800 mm, 3.2000 mm): パッド B1 [<no net>] - J100 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(-12.1800 mm, 2.4000 mm): パッド A9 [<no net>] - J100 ( B.Cu 上)
+    @(-12.1800 mm, 2.4000 mm): パッド B4 [<no net>] - J100 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(-12.1800 mm, 2.4000 mm): パッド A9 [<no net>] - J100 ( B.Cu 上)
+    @(-12.1800 mm, 1.7500 mm): パッド B5 [<no net>] - J100 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(-12.1800 mm, 3.2000 mm): パッド A12 [<no net>] - J100 ( B.Cu 上)
+    @(-12.1800 mm, 3.2000 mm): パッド B1 [<no net>] - J100 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(-12.1800 mm, 3.2000 mm): パッド A12 [<no net>] - J100 ( B.Cu 上)
+    @(-12.1800 mm, 2.4000 mm): パッド B4 [<no net>] - J100 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(-12.1800 mm, 3.2000 mm): パッド B1 [<no net>] - J100 ( B.Cu 上)
+    @(-12.1800 mm, 2.4000 mm): パッド B4 [<no net>] - J100 ( B.Cu 上)
+[solder_mask_bridge]: 異なるネットのアイテムが裏面ハンダマスクの開口部で接続されている
+    Rule: 基板セットアップのハンダマスクの最小幅; error
+    @(-12.1800 mm, 2.4000 mm): パッド B4 [<no net>] - J100 ( B.Cu 上)
+    @(-12.1800 mm, 1.7500 mm): パッド B5 [<no net>] - J100 ( B.Cu 上)
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(4.2625 mm, 14.1450 mm): セグメント (Edge.Cuts 上)
+    @(5.2700 mm, 15.4000 mm): セグメント of SW101 、B.Silkscreen 上
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(4.2625 mm, 14.1450 mm): セグメント (Edge.Cuts 上)
+    @(3.9800 mm, 14.1000 mm): セグメント of SW101 、B.Silkscreen 上
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(-4.2625 mm, 4.9050 mm): セグメント (Edge.Cuts 上)
+    @(-5.2700 mm, 12.6000 mm): セグメント of SW100 、B.Silkscreen 上
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(-4.2625 mm, 4.9050 mm): セグメント (Edge.Cuts 上)
+    @(-3.9800 mm, 13.9000 mm): セグメント of SW100 、B.Silkscreen 上
+[lib_footprint_issues]: フットプリントライブラリ 'kbd_local' は現在の設定では有効化されていません
+    Local override; warning
+    @(-128.5875 mm, 41.1812 mm): フットプリント BT3
+[lib_footprint_issues]: フットプリントライブラリ 'kbd_local' は現在の設定では有効化されていません
+    Local override; warning
+    @(90.4875 mm, 38.9813 mm): フットプリント G***
+[lib_footprint_issues]: フットプリントライブラリ 'kbd_local' は現在の設定では有効化されていません
+    Local override; warning
+    @(-52.3875 mm, -22.1313 mm): フットプリント BT2
+[lib_footprint_issues]: フットプリントライブラリ 'kbd_local' は現在の設定では有効化されていません
+    Local override; warning
+    @(52.3875 mm, -22.1313 mm): フットプリント rBT2
+[lib_footprint_issues]: フットプリントライブラリ 'kbd_local' は現在の設定では有効化されていません
+    Local override; warning
+    @(-109.5375 mm, 41.1812 mm): フットプリント BT4
+[lib_footprint_issues]: フットプリントライブラリ 'kbd_local' は現在の設定では有効化されていません
+    Local override; warning
+    @(90.4875 mm, -22.1313 mm): フットプリント rBT1
+[lib_footprint_issues]: フットプリントライブラリ 'kbd_local' は現在の設定では有効化されていません
+    Local override; warning
+    @(128.5875 mm, 41.1812 mm): フットプリント rBT3
+[lib_footprint_issues]: フットプリントライブラリ 'kbd_local' は現在の設定では有効化されていません
+    Local override; warning
+    @(-90.4875 mm, 38.9813 mm): フットプリント G***
+[lib_footprint_issues]: フットプリントライブラリ 'kbd_local' は現在の設定では有効化されていません
+    Local override; warning
+    @(109.5375 mm, 41.1812 mm): フットプリント rBT4
+[lib_footprint_issues]: フットプリントライブラリ 'kbd_local' は現在の設定では有効化されていません
+    Local override; warning
+    @(-90.4875 mm, -22.1313 mm): フットプリント BT1
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(-1.7525 mm, 29.6725 mm): 基板上のテキスト 'Edge of body' ( B.Fab 上)
+
+** Found 40 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(-122.7455 mm, -12.2238 mm): パッド 2 [GND] - SW19 ( B.Cu 上)
+    @(-103.6955 mm, -12.2238 mm): パッド 2 [GND] - SW18 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(-103.6955 mm, -12.2238 mm): パッド 2 [GND] - SW18 ( B.Cu 上)
+    @(-103.6955 mm, 6.8262 mm): パッド 2 [GND] - SW17 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(-103.6955 mm, 6.8262 mm): パッド 2 [GND] - SW17 ( B.Cu 上)
+    @(-103.6955 mm, 25.8762 mm): パッド 2 [GND] - SW16 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(-103.6955 mm, 6.8262 mm): パッド 2 [GND] - SW17 ( B.Cu 上)
+    @(-122.7455 mm, 6.8262 mm): パッド 2 [GND] - SW20 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(-103.6955 mm, 25.8762 mm): パッド 2 [GND] - SW16 ( B.Cu 上)
+    @(-122.7455 mm, 25.8762 mm): パッド 2 [GND] - SW21 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(-103.6955 mm, 25.8762 mm): パッド 2 [GND] - SW16 ( B.Cu 上)
+    @(-84.6455 mm, 21.1137 mm): パッド 2 [GND] - SW15 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(-84.6455 mm, -16.9862 mm): パッド 2 [GND] - SW13 ( B.Cu 上)
+    @(-84.6455 mm, 2.0638 mm): パッド 2 [GND] - SW14 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(-84.6455 mm, 2.0638 mm): パッド 2 [GND] - SW14 ( B.Cu 上)
+    @(-84.6455 mm, 21.1137 mm): パッド 2 [GND] - SW15 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(-84.6455 mm, 2.0638 mm): パッド 2 [GND] - SW14 ( B.Cu 上)
+    @(-65.5955 mm, -0.3175 mm): パッド 2 [GND] - SW11 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(-65.5955 mm, -0.3175 mm): パッド 2 [GND] - SW11 ( B.Cu 上)
+    @(-65.5955 mm, 18.7325 mm): パッド 2 [GND] - SW10 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(-65.5955 mm, -0.3175 mm): パッド 2 [GND] - SW11 ( B.Cu 上)
+    @(-65.5955 mm, -19.3675 mm): パッド 2 [GND] - SW12 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(-65.5955 mm, 18.7325 mm): パッド 2 [GND] - SW10 ( B.Cu 上)
+    @(-46.5455 mm, 21.1137 mm): パッド 2 [GND] - SW7 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(-46.5455 mm, 2.0638 mm): パッド 2 [GND] - SW6 ( B.Cu 上)
+    @(-46.5455 mm, -16.9862 mm): パッド 2 [GND] - SW5 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(-46.5455 mm, 21.1137 mm): パッド 2 [GND] - SW7 ( B.Cu 上)
+    @(-46.5455 mm, 2.0638 mm): パッド 2 [GND] - SW6 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(-46.5455 mm, 21.1137 mm): パッド 2 [GND] - SW7 ( B.Cu 上)
+    @(-27.4955 mm, 23.4950 mm): パッド 2 [GND] - SW2 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(-46.5455 mm, 21.1137 mm): パッド 2 [GND] - SW7 ( B.Cu 上)
+    @(-56.0705 mm, 42.5450 mm): パッド 2 [GND] - SW9 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(-34.3314 mm, 46.0402 mm): パッド 2 [GND] - SW8 ( B.Cu 上)
+    @(-56.0705 mm, 42.5450 mm): パッド 2 [GND] - SW9 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(-27.4955 mm, -14.6050 mm): パッド 2 [GND] - SW4 ( B.Cu 上)
+    @(-27.4955 mm, 4.4450 mm): パッド 2 [GND] - SW3 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(-27.4955 mm, 4.4450 mm): パッド 2 [GND] - SW3 ( B.Cu 上)
+    @(-27.4955 mm, 23.4950 mm): パッド 2 [GND] - SW2 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(-23.4643 mm, 48.8391 mm): パッド 2 [GND] - SW1 ( B.Cu 上)
+    @(-34.3314 mm, 46.0402 mm): パッド 2 [GND] - SW8 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(39.1795 mm, -14.6050 mm): パッド 2 [GNDR] - rSW4 ( B.Cu 上)
+    @(39.1795 mm, 4.4450 mm): パッド 2 [GNDR] - rSW3 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(39.1795 mm, 23.4950 mm): パッド 2 [GNDR] - rSW2 ( B.Cu 上)
+    @(39.1795 mm, 4.4450 mm): パッド 2 [GNDR] - rSW3 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(39.1795 mm, 23.4950 mm): パッド 2 [GNDR] - rSW2 ( B.Cu 上)
+    @(45.7626 mm, 43.6229 mm): パッド 2 [GNDR] - rSW8 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(45.7626 mm, 43.6229 mm): パッド 2 [GNDR] - rSW8 ( B.Cu 上)
+    @(67.7545 mm, 42.5450 mm): パッド 2 [GNDR] - rSW9 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(45.7626 mm, 43.6229 mm): パッド 2 [GNDR] - rSW8 ( B.Cu 上)
+    @(28.1942 mm, 59.5229 mm): パッド 2 [GNDR] - rSW1 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(58.2295 mm, -16.9862 mm): パッド 2 [GNDR] - rSW5 ( B.Cu 上)
+    @(58.2295 mm, 2.0638 mm): パッド 2 [GNDR] - rSW6 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(58.2295 mm, 2.0638 mm): パッド 2 [GNDR] - rSW6 ( B.Cu 上)
+    @(58.2295 mm, 21.1137 mm): パッド 2 [GNDR] - rSW7 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(58.2295 mm, 2.0638 mm): パッド 2 [GNDR] - rSW6 ( B.Cu 上)
+    @(39.1795 mm, 4.4450 mm): パッド 2 [GNDR] - rSW3 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(77.2795 mm, -0.3175 mm): パッド 2 [GNDR] - rSW11 ( B.Cu 上)
+    @(77.2795 mm, -19.3675 mm): パッド 2 [GNDR] - rSW12 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(77.2795 mm, -0.3175 mm): パッド 2 [GNDR] - rSW11 ( B.Cu 上)
+    @(58.2295 mm, 2.0638 mm): パッド 2 [GNDR] - rSW6 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(77.2795 mm, -0.3175 mm): パッド 2 [GNDR] - rSW11 ( B.Cu 上)
+    @(96.3295 mm, 2.0638 mm): パッド 2 [GNDR] - rSW14 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(77.2795 mm, 18.7325 mm): パッド 2 [GNDR] - rSW10 ( B.Cu 上)
+    @(77.2795 mm, -0.3175 mm): パッド 2 [GNDR] - rSW11 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(96.3295 mm, -16.9862 mm): パッド 2 [GNDR] - rSW13 ( B.Cu 上)
+    @(96.3295 mm, 2.0638 mm): パッド 2 [GNDR] - rSW14 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(96.3295 mm, -16.9862 mm): パッド 2 [GNDR] - rSW13 ( B.Cu 上)
+    @(115.3795 mm, -12.2238 mm): パッド 2 [GNDR] - rSW18 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(96.3295 mm, 21.1137 mm): パッド 2 [GNDR] - rSW15 ( B.Cu 上)
+    @(96.3295 mm, 2.0638 mm): パッド 2 [GNDR] - rSW14 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(115.3795 mm, -12.2238 mm): パッド 2 [GNDR] - rSW18 ( B.Cu 上)
+    @(115.3795 mm, 6.8262 mm): パッド 2 [GNDR] - rSW17 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(115.3795 mm, 6.8262 mm): パッド 2 [GNDR] - rSW17 ( B.Cu 上)
+    @(134.4295 mm, 6.8262 mm): パッド 2 [GNDR] - rSW20 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(115.3795 mm, 25.8762 mm): パッド 2 [GNDR] - rSW16 ( B.Cu 上)
+    @(115.3795 mm, 6.8262 mm): パッド 2 [GNDR] - rSW17 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(115.3795 mm, 25.8762 mm): パッド 2 [GNDR] - rSW16 ( B.Cu 上)
+    @(134.4295 mm, 25.8762 mm): パッド 2 [GNDR] - rSW21 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(134.4295 mm, -12.2238 mm): パッド 2 [GNDR] - rSW19 ( B.Cu 上)
+    @(115.3795 mm, -12.2238 mm): パッド 2 [GNDR] - rSW18 ( B.Cu 上)
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Thermal relief connection to zone incomplete
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Silkscreen clipped by solder mask
+    - Text height out of range
+    - Text thickness out of range
+    - PTH inside courtyard
+    - NPTH inside courtyard
+    - Footprint doesn't match copy in library
+
+** End of Report **

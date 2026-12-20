@@ -24,14 +24,14 @@ fp-info-cache
 *.ses
 
 # Local comparison boards, previews and intermediate checks
-/pcbs/corne-cherry/hotswap-before-*/
-/pcbs/corne-cherry/hotswap/baseline-*
-/pcbs/corne-cherry/hotswap/*checkpoint*.kicad_pcb
-/pcbs/corne-cherry/hotswap/*pre-drc.kicad_pcb
-/pcbs/corne-cherry/hotswap/*preview*.txt
-/pcbs/corne-cherry/hotswap/*applied*.txt
-/pcbs/corne-cherry/hotswap/3d-*.png
-/pcbs/corne-cherry/hotswap/*.rpt
+/pcb-before-*/
+/pcb/baseline-*
+/pcb/*checkpoint*.kicad_pcb
+/pcb/*pre-drc.kicad_pcb
+/pcb/*preview*.txt
+/pcb/*applied*.txt
+/pcb/3d-*.png
+/pcb/*.rpt
 
 # Local fabrication and order exports
 jlcpcb/

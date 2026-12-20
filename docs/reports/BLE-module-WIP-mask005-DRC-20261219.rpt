@@ -1,0 +1,549 @@
+** Drc report for corne-cherry.kicad_pcb **
+** Created on 2026-12-19T15:14:24 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 11 DRC violations **
+[lib_footprint_issues]: フットプリントライブラリ 'kbd_local' は現在の設定では有効化されていません
+    Local override; warning
+    @(-128.5875 mm, 41.1812 mm): フットプリント BT3
+[lib_footprint_issues]: フットプリントライブラリ 'kbd_local' は現在の設定では有効化されていません
+    Local override; warning
+    @(90.4875 mm, 38.9813 mm): フットプリント G***
+[lib_footprint_issues]: フットプリントライブラリ 'kbd_local' は現在の設定では有効化されていません
+    Local override; warning
+    @(-52.3875 mm, -22.1313 mm): フットプリント BT2
+[lib_footprint_issues]: フットプリントライブラリ 'kbd_local' は現在の設定では有効化されていません
+    Local override; warning
+    @(52.3875 mm, -22.1313 mm): フットプリント rBT2
+[lib_footprint_issues]: フットプリントライブラリ 'kbd_local' は現在の設定では有効化されていません
+    Local override; warning
+    @(-109.5375 mm, 41.1812 mm): フットプリント BT4
+[lib_footprint_issues]: フットプリントライブラリ 'kbd_local' は現在の設定では有効化されていません
+    Local override; warning
+    @(90.4875 mm, -22.1313 mm): フットプリント rBT1
+[lib_footprint_issues]: フットプリントライブラリ 'kbd_local' は現在の設定では有効化されていません
+    Local override; warning
+    @(128.5875 mm, 41.1812 mm): フットプリント rBT3
+[lib_footprint_issues]: フットプリントライブラリ 'kbd_local' は現在の設定では有効化されていません
+    Local override; warning
+    @(-90.4875 mm, 38.9813 mm): フットプリント G***
+[lib_footprint_issues]: フットプリントライブラリ 'kbd_local' は現在の設定では有効化されていません
+    Local override; warning
+    @(109.5375 mm, 41.1812 mm): フットプリント rBT4
+[lib_footprint_issues]: フットプリントライブラリ 'kbd_local' は現在の設定では有効化されていません
+    Local override; warning
+    @(-90.4875 mm, -22.1313 mm): フットプリント BT1
+[nonmirrored_text_on_back_layer]: Non-Mirrored text on back layer
+    Local override; warning
+    @(-1.7525 mm, 29.6725 mm): 基板上のテキスト 'Edge of body' ( B.Fab 上)
+
+** Found 40 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(39.1795 mm, -14.6050 mm): パッド 2 [GNDR] - rSW4 ( B.Cu 上)
+    @(39.1795 mm, 4.4450 mm): パッド 2 [GNDR] - rSW3 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(39.1795 mm, 23.4950 mm): パッド 2 [GNDR] - rSW2 ( B.Cu 上)
+    @(39.1795 mm, 4.4450 mm): パッド 2 [GNDR] - rSW3 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(39.1795 mm, 23.4950 mm): パッド 2 [GNDR] - rSW2 ( B.Cu 上)
+    @(45.7626 mm, 43.6229 mm): パッド 2 [GNDR] - rSW8 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(45.7626 mm, 43.6229 mm): パッド 2 [GNDR] - rSW8 ( B.Cu 上)
+    @(67.7545 mm, 42.5450 mm): パッド 2 [GNDR] - rSW9 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(45.7626 mm, 43.6229 mm): パッド 2 [GNDR] - rSW8 ( B.Cu 上)
+    @(28.1942 mm, 59.5229 mm): パッド 2 [GNDR] - rSW1 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(58.2295 mm, -16.9862 mm): パッド 2 [GNDR] - rSW5 ( B.Cu 上)
+    @(58.2295 mm, 2.0638 mm): パッド 2 [GNDR] - rSW6 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(58.2295 mm, 2.0638 mm): パッド 2 [GNDR] - rSW6 ( B.Cu 上)
+    @(58.2295 mm, 21.1137 mm): パッド 2 [GNDR] - rSW7 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(58.2295 mm, 2.0638 mm): パッド 2 [GNDR] - rSW6 ( B.Cu 上)
+    @(39.1795 mm, 4.4450 mm): パッド 2 [GNDR] - rSW3 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(77.2795 mm, -0.3175 mm): パッド 2 [GNDR] - rSW11 ( B.Cu 上)
+    @(77.2795 mm, -19.3675 mm): パッド 2 [GNDR] - rSW12 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(77.2795 mm, -0.3175 mm): パッド 2 [GNDR] - rSW11 ( B.Cu 上)
+    @(58.2295 mm, 2.0638 mm): パッド 2 [GNDR] - rSW6 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(77.2795 mm, -0.3175 mm): パッド 2 [GNDR] - rSW11 ( B.Cu 上)
+    @(96.3295 mm, 2.0638 mm): パッド 2 [GNDR] - rSW14 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(77.2795 mm, 18.7325 mm): パッド 2 [GNDR] - rSW10 ( B.Cu 上)
+    @(77.2795 mm, -0.3175 mm): パッド 2 [GNDR] - rSW11 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(96.3295 mm, -16.9862 mm): パッド 2 [GNDR] - rSW13 ( B.Cu 上)
+    @(96.3295 mm, 2.0638 mm): パッド 2 [GNDR] - rSW14 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(96.3295 mm, -16.9862 mm): パッド 2 [GNDR] - rSW13 ( B.Cu 上)
+    @(115.3795 mm, -12.2238 mm): パッド 2 [GNDR] - rSW18 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(96.3295 mm, 21.1137 mm): パッド 2 [GNDR] - rSW15 ( B.Cu 上)
+    @(96.3295 mm, 2.0638 mm): パッド 2 [GNDR] - rSW14 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(115.3795 mm, -12.2238 mm): パッド 2 [GNDR] - rSW18 ( B.Cu 上)
+    @(115.3795 mm, 6.8262 mm): パッド 2 [GNDR] - rSW17 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(115.3795 mm, 6.8262 mm): パッド 2 [GNDR] - rSW17 ( B.Cu 上)
+    @(134.4295 mm, 6.8262 mm): パッド 2 [GNDR] - rSW20 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(115.3795 mm, 25.8762 mm): パッド 2 [GNDR] - rSW16 ( B.Cu 上)
+    @(115.3795 mm, 6.8262 mm): パッド 2 [GNDR] - rSW17 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(115.3795 mm, 25.8762 mm): パッド 2 [GNDR] - rSW16 ( B.Cu 上)
+    @(134.4295 mm, 25.8762 mm): パッド 2 [GNDR] - rSW21 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(134.4295 mm, -12.2238 mm): パッド 2 [GNDR] - rSW19 ( B.Cu 上)
+    @(115.3795 mm, -12.2238 mm): パッド 2 [GNDR] - rSW18 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(-122.7455 mm, -12.2238 mm): パッド 2 [GND] - SW19 ( B.Cu 上)
+    @(-103.6955 mm, -12.2238 mm): パッド 2 [GND] - SW18 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(-103.6955 mm, -12.2238 mm): パッド 2 [GND] - SW18 ( B.Cu 上)
+    @(-103.6955 mm, 6.8262 mm): パッド 2 [GND] - SW17 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(-103.6955 mm, 6.8262 mm): パッド 2 [GND] - SW17 ( B.Cu 上)
+    @(-103.6955 mm, 25.8762 mm): パッド 2 [GND] - SW16 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(-103.6955 mm, 6.8262 mm): パッド 2 [GND] - SW17 ( B.Cu 上)
+    @(-122.7455 mm, 6.8262 mm): パッド 2 [GND] - SW20 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(-103.6955 mm, 25.8762 mm): パッド 2 [GND] - SW16 ( B.Cu 上)
+    @(-122.7455 mm, 25.8762 mm): パッド 2 [GND] - SW21 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(-103.6955 mm, 25.8762 mm): パッド 2 [GND] - SW16 ( B.Cu 上)
+    @(-84.6455 mm, 21.1137 mm): パッド 2 [GND] - SW15 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(-84.6455 mm, -16.9862 mm): パッド 2 [GND] - SW13 ( B.Cu 上)
+    @(-84.6455 mm, 2.0638 mm): パッド 2 [GND] - SW14 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(-84.6455 mm, 2.0638 mm): パッド 2 [GND] - SW14 ( B.Cu 上)
+    @(-84.6455 mm, 21.1137 mm): パッド 2 [GND] - SW15 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(-84.6455 mm, 2.0638 mm): パッド 2 [GND] - SW14 ( B.Cu 上)
+    @(-65.5955 mm, -0.3175 mm): パッド 2 [GND] - SW11 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(-65.5955 mm, -0.3175 mm): パッド 2 [GND] - SW11 ( B.Cu 上)
+    @(-65.5955 mm, 18.7325 mm): パッド 2 [GND] - SW10 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(-65.5955 mm, -0.3175 mm): パッド 2 [GND] - SW11 ( B.Cu 上)
+    @(-65.5955 mm, -19.3675 mm): パッド 2 [GND] - SW12 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(-65.5955 mm, 18.7325 mm): パッド 2 [GND] - SW10 ( B.Cu 上)
+    @(-46.5455 mm, 21.1137 mm): パッド 2 [GND] - SW7 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(-46.5455 mm, 2.0638 mm): パッド 2 [GND] - SW6 ( B.Cu 上)
+    @(-46.5455 mm, -16.9862 mm): パッド 2 [GND] - SW5 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(-46.5455 mm, 21.1137 mm): パッド 2 [GND] - SW7 ( B.Cu 上)
+    @(-46.5455 mm, 2.0638 mm): パッド 2 [GND] - SW6 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(-46.5455 mm, 21.1137 mm): パッド 2 [GND] - SW7 ( B.Cu 上)
+    @(-27.4955 mm, 23.4950 mm): パッド 2 [GND] - SW2 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(-46.5455 mm, 21.1137 mm): パッド 2 [GND] - SW7 ( B.Cu 上)
+    @(-56.0705 mm, 42.5450 mm): パッド 2 [GND] - SW9 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(-34.3314 mm, 46.0402 mm): パッド 2 [GND] - SW8 ( B.Cu 上)
+    @(-56.0705 mm, 42.5450 mm): パッド 2 [GND] - SW9 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(-27.4955 mm, -14.6050 mm): パッド 2 [GND] - SW4 ( B.Cu 上)
+    @(-27.4955 mm, 4.4450 mm): パッド 2 [GND] - SW3 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(-27.4955 mm, 4.4450 mm): パッド 2 [GND] - SW3 ( B.Cu 上)
+    @(-27.4955 mm, 23.4950 mm): パッド 2 [GND] - SW2 ( B.Cu 上)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(-23.4643 mm, 48.8391 mm): パッド 2 [GND] - SW1 ( B.Cu 上)
+    @(-34.3314 mm, 46.0402 mm): パッド 2 [GND] - SW8 ( B.Cu 上)
+
+** Found 135 Footprint errors **
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(-90.4875 mm, 38.9813 mm): フットプリント G***
+    @(90.4875 mm, 38.9813 mm): フットプリント G***
+[footprint_symbol_mismatch]: フットプリントの属性がシンボルと一致しない: '部品表(BOM)から除外' の設定が異なります
+    Local override; warning
+    @(-90.4875 mm, -22.1313 mm): フットプリント BT1
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Mounting Hole without connection', 回路図: '')
+    Local override; warning
+    @(-90.4875 mm, -22.1313 mm): フットプリント BT1
+[footprint_symbol_mismatch]: フットプリントの属性がシンボルと一致しない: '部品表(BOM)から除外' の設定が異なります
+    Local override; warning
+    @(-52.3875 mm, -22.1313 mm): フットプリント BT2
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Mounting Hole without connection', 回路図: '')
+    Local override; warning
+    @(-52.3875 mm, -22.1313 mm): フットプリント BT2
+[footprint_symbol_mismatch]: フットプリントの属性がシンボルと一致しない: '部品表(BOM)から除外' の設定が異なります
+    Local override; warning
+    @(-128.5875 mm, 41.1812 mm): フットプリント BT3
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Mounting Hole without connection', 回路図: '')
+    Local override; warning
+    @(-128.5875 mm, 41.1812 mm): フットプリント BT3
+[footprint_symbol_mismatch]: フットプリントの属性がシンボルと一致しない: '部品表(BOM)から除外' の設定が異なります
+    Local override; warning
+    @(-109.5375 mm, 41.1812 mm): フットプリント BT4
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Mounting Hole without connection', 回路図: '')
+    Local override; warning
+    @(-109.5375 mm, 41.1812 mm): フットプリント BT4
+[missing_footprint]: 見つからないフットプリント C1 (27p)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント C2 (27p)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント C3 (100n)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント C4 (100n)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント C5 (1u)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント C6 (10u)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント C7 (100n)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント C8 (1u)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント C9 (100n)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント C10 (100n)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント C11 (10u)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント C12 (100n)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント C13 (100n)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント C14 (100n)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント C15 (100n)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント C16 (1u)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント J1 (TYPE-C-31-M-13C)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント J2 (TRS)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント J3 (Conn_01x04)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント J4 (Conn_01x03)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント R1 (5.1k)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント R2 (5.1k)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント R3 (1k)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント R4 (27)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント R5 (27)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント R6 (1k)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント R7 (10k)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント R8 (5.6k)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント R9 (10K)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント SMDSW1 (TS-1088R-02026)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント SMDSW2 (TS-1088R-02026)
+    Local override; warning
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(-21.1841 mm, 56.2375 mm): フットプリント SW1
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(-33.3375 mm, 28.5750 mm): フットプリント SW2
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(-33.3375 mm, 9.5250 mm): フットプリント SW3
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(-33.3375 mm, -9.5250 mm): フットプリント SW4
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(-52.3875 mm, -11.9062 mm): フットプリント SW5
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(-52.3875 mm, 7.1437 mm): フットプリント SW6
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(-52.3875 mm, 26.1938 mm): フットプリント SW7
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(-41.0980 mm, 49.8017 mm): フットプリント SW8
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(-61.9125 mm, 47.6250 mm): フットプリント SW9
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(-71.4375 mm, 23.8125 mm): フットプリント SW10
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(-71.4375 mm, 4.7625 mm): フットプリント SW11
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(-71.4375 mm, -14.2875 mm): フットプリント SW12
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(-90.4875 mm, -11.9062 mm): フットプリント SW13
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(-90.4875 mm, 7.1437 mm): フットプリント SW14
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(-90.4875 mm, 26.1938 mm): フットプリント SW15
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(-109.5375 mm, 30.9563 mm): フットプリント SW16
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(-109.5375 mm, 11.9062 mm): フットプリント SW17
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(-109.5375 mm, -7.1437 mm): フットプリント SW18
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(-128.5875 mm, -7.1437 mm): フットプリント SW19
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(-128.5875 mm, 11.9062 mm): フットプリント SW20
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(-128.5875 mm, 30.9563 mm): フットプリント SW21
+[missing_footprint]: 見つからないフットプリント U1 (RP2040)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント U2 (NCP1117LPST33T3G)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント U3 (TPD4E05U06DQAR)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント U4 (W25Q128JVSIQ)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント Y1 (12MHz 18pF)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント ZD1 (RB521S30T1G)
+    Local override; warning
+[footprint_symbol_mismatch]: フットプリントの属性がシンボルと一致しない: '部品表(BOM)から除外' の設定が異なります
+    Local override; warning
+    @(90.4875 mm, -22.1313 mm): フットプリント rBT1
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Mounting Hole without connection', 回路図: '')
+    Local override; warning
+    @(90.4875 mm, -22.1313 mm): フットプリント rBT1
+[footprint_symbol_mismatch]: フットプリントの属性がシンボルと一致しない: '部品表(BOM)から除外' の設定が異なります
+    Local override; warning
+    @(52.3875 mm, -22.1313 mm): フットプリント rBT2
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Mounting Hole without connection', 回路図: '')
+    Local override; warning
+    @(52.3875 mm, -22.1313 mm): フットプリント rBT2
+[footprint_symbol_mismatch]: フットプリントの属性がシンボルと一致しない: '部品表(BOM)から除外' の設定が異なります
+    Local override; warning
+    @(128.5875 mm, 41.1812 mm): フットプリント rBT3
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Mounting Hole without connection', 回路図: '')
+    Local override; warning
+    @(128.5875 mm, 41.1812 mm): フットプリント rBT3
+[footprint_symbol_mismatch]: フットプリントの属性がシンボルと一致しない: '部品表(BOM)から除外' の設定が異なります
+    Local override; warning
+    @(109.5375 mm, 41.1812 mm): フットプリント rBT4
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Mounting Hole without connection', 回路図: '')
+    Local override; warning
+    @(109.5375 mm, 41.1812 mm): フットプリント rBT4
+[missing_footprint]: 見つからないフットプリント rC1 (27p)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント rC2 (27p)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント rC3 (100n)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント rC4 (100n)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント rC5 (1u)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント rC6 (10u)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント rC7 (100n)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント rC8 (1u)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント rC9 (100n)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント rC10 (100n)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント rC11 (10u)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント rC12 (100n)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント rC13 (100n)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント rC14 (100n)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント rC15 (100n)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント rC16 (1u)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント rJ1 (TYPE-C-31-M-13C)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント rJ2 (TRS)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント rJ3 (Conn_01x04)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント rJ4 (Conn_01x03)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント rR1 (5.1k)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント rR2 (5.1k)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント rR3 (1k)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント rR4 (27)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント rR5 (27)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント rR6 (1k)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント rR7 (10k)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント rR8 (5.6k)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント rR9 (10K)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント rSMDSW1 (TS-1088R-02026)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント rSMDSW2 (TS-1088R-02026)
+    Local override; warning
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(21.1841 mm, 56.2375 mm): フットプリント rSW1
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(33.3375 mm, 28.5750 mm): フットプリント rSW2
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(33.3375 mm, 9.5250 mm): フットプリント rSW3
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(33.3375 mm, -9.5250 mm): フットプリント rSW4
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(52.3875 mm, -11.9062 mm): フットプリント rSW5
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(52.3875 mm, 7.1437 mm): フットプリント rSW6
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(52.3875 mm, 26.1938 mm): フットプリント rSW7
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(41.0980 mm, 49.8017 mm): フットプリント rSW8
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(61.9125 mm, 47.6250 mm): フットプリント rSW9
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(71.4375 mm, 23.8125 mm): フットプリント rSW10
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(71.4375 mm, 4.7625 mm): フットプリント rSW11
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(71.4375 mm, -14.2875 mm): フットプリント rSW12
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(90.4875 mm, -11.9062 mm): フットプリント rSW13
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(90.4875 mm, 7.1437 mm): フットプリント rSW14
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(90.4875 mm, 26.1938 mm): フットプリント rSW15
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(109.5375 mm, 30.9563 mm): フットプリント rSW16
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(109.5375 mm, 11.9062 mm): フットプリント rSW17
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(109.5375 mm, -7.1437 mm): フットプリント rSW18
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(128.5875 mm, -7.1437 mm): フットプリント rSW19
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(128.5875 mm, 11.9062 mm): フットプリント rSW20
+[footprint_symbol_field_mismatch]: フィールド 'Description' が異なります(プリント基板図: 'Push button switch, generic, two pins', 回路図: '')
+    Local override; warning
+    @(128.5875 mm, 30.9563 mm): フットプリント rSW21
+[missing_footprint]: 見つからないフットプリント rU1 (RP2040)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント rU2 (NCP1117LPST33T3G)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント rU3 (TPD4E05U06DQAR)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント rU4 (W25Q128JVSIQ)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント rY1 (12MHz 18pF)
+    Local override; warning
+[missing_footprint]: 見つからないフットプリント rZD1 (RB521S30T1G)
+    Local override; warning
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(90.4875 mm, 38.9813 mm): フットプリント G***
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(-90.4875 mm, 38.9813 mm): フットプリント G***
+
+** Ignored checks **
+    - Thermal relief connection to zone incomplete
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Silkscreen clipped by solder mask
+    - Text height out of range
+    - Text thickness out of range
+    - PTH inside courtyard
+    - NPTH inside courtyard
+    - Footprint doesn't match copy in library
+
+** End of Report **
