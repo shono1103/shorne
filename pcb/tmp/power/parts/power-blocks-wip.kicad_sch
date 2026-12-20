@@ -210,7 +210,7 @@
 				(justify left top)
 			)
 		)
-		(pin "USB_5V_TBD" output
+		(pin "USB_5V" output
 			(at 55.88 121.92 0)
 			(uuid "ebef3c60-d133-44e2-b37f-b4f62ebf09c4")
 			(effects
@@ -281,7 +281,7 @@
 				(justify left top)
 			)
 		)
-		(pin "USB_5V_TBD" input
+		(pin "USB_5V" input
 			(at 76.2 121.92 180)
 			(uuid "e15568b0-957e-4cea-9d95-1c579792b648")
 			(effects
@@ -291,7 +291,7 @@
 				(justify left)
 			)
 		)
-		(pin "USB_3V3_TBD" output
+		(pin "USB_3V3" output
 			(at 116.84 121.92 0)
 			(uuid "c179e2a1-b66a-4032-9354-cb1b6a94ce52")
 			(effects
@@ -352,7 +352,7 @@
 				(justify left)
 			)
 		)
-		(pin "USB_3V3_TBD" input
+		(pin "USB_3V3" input
 			(at 142.24 76.2 180)
 			(uuid "d4c0efd5-84a7-467e-8141-0860f568cde9")
 			(effects
@@ -423,7 +423,7 @@
 				(justify left)
 			)
 		)
-		(pin "USB_5V_TBD" input
+		(pin "USB_5V" input
 			(at 208.28 76.2 180)
 			(uuid "24fa8873-f46c-409b-ac32-0e85d24ac2a8")
 			(effects
@@ -678,7 +678,7 @@
 		)
 		(uuid "4034b5ff-7a27-4660-aa44-36b0abbdfdb4")
 	)
-	(label "USB_5V_TBD"
+	(label "USB_5V"
 		(at 78.74 147.32 0)
 		(effects
 			(font
@@ -688,7 +688,7 @@
 		)
 		(uuid "6ed31962-71f5-4b55-ac94-faf51dbfe9bd")
 	)
-	(label "USB_3V3_TBD"
+	(label "USB_3V3"
 		(at 118.11 121.92 0)
 		(effects
 			(font

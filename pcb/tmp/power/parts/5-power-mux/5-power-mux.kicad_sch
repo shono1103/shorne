@@ -2373,7 +2373,7 @@
 		)
 		(uuid "5f416725-4039-46ac-9cf6-75e818ada935")
 	)
-	(text "USB_3V3_TBD: SEE LT1761 CONCEPT BELOW\nLT1763-3.3 IS AN ALTERNATIVE ONLY; NOT WIRED.\nCHECK PRIORITY, OFF, VIN/LOAD, REVERSE AND HANDOFF."
+	(text "USB_3V3: SEE LT1761 CONCEPT BELOW\nLT1763-3.3 IS AN ALTERNATIVE ONLY; NOT WIRED.\nCHECK PRIORITY, OFF, VIN/LOAD, REVERSE AND HANDOFF."
 		(exclude_from_sim no)
 		(at 130.81 100.33 0)
 		(effects
@@ -2485,7 +2485,7 @@
 		)
 		(uuid "ce73fcbc-73ed-475e-90a6-29754fc61a37")
 	)
-	(label "USB_3V3_TBD"
+	(label "USB_3V3"
 		(at 114.3 52.07 0)
 		(effects
 			(font
@@ -3083,7 +3083,7 @@
 			)
 		)
 	)
-	(hierarchical_label "USB_3V3_TBD"
+	(hierarchical_label "USB_3V3"
 		(shape input)
 		(at 132.08 66.04 180)
 		(effects

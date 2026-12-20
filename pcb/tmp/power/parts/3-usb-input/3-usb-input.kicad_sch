@@ -3961,7 +3961,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(hierarchical_label "USB_5V_TBD"
+	(hierarchical_label "USB_5V"
 		(shape output)
 		(at 101.6 76.2 0)
 		(effects
@@ -4217,7 +4217,7 @@
 		)
 		(uuid "ea7fc571-39b9-4374-ab5f-a27b8be9f955")
 	)
-	(label "USB_5V_TBD"
+	(label "USB_5V"
 		(at 78.74 93.98 0)
 		(effects
 			(font
@@ -5213,7 +5213,7 @@
 		)
 		(uuid "0007a8ad-a406-4075-947a-cdba9f8d98e5")
 	)
-	(label "USB_5V_TBD"
+	(label "USB_5V"
 		(at 91.44 76.2 180)
 		(effects
 			(font
