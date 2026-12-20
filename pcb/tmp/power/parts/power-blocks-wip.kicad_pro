@@ -527,7 +527,7 @@
   "pcbnew": {
     "last_paths": {
       "idf": "",
-      "netlist": "power-circuit-wip.net",
+      "netlist": "",
       "plot": "",
       "specctra_dsn": "",
       "step": "",
@@ -660,9 +660,9 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "power-circuit-wip.kicad_sch",
-        "name": "power-circuit-wip",
-        "uuid": "ccbeb254-fa74-4b62-af2d-6cb6a63bf62d"
+        "filename": "power-blocks-wip.kicad_sch",
+        "name": "power-blocks-wip",
+        "uuid": "bdc7e25d-4266-47ea-b1ed-ab690edcd8ef"
       }
     ],
     "used_designators": "#PWR1-2,C1-3,L1,R1-3,U1-2",
