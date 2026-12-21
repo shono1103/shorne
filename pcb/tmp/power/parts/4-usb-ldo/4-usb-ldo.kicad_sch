@@ -2469,6 +2469,28 @@
 		)
 		(uuid "c75bf643-9145-49d4-b3cc-d156f065c6cd")
 	)
+	(hierarchical_label "USB_5V"
+		(shape input)
+		(at 38.1 130.81 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1f94eece-9d75-4e53-9935-045eb0b99af0")
+	)
+	(hierarchical_label "USB_3V3"
+		(shape output)
+		(at 95.25 130.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b60adc7b-dd47-4d0a-8608-416e29a6e9a6")
+	)
 	(symbol
 		(lib_id "Regulator_Linear:LT1761-3.3")
 		(at 73.66 133.35 0)
@@ -2956,27 +2978,4 @@
 			)
 		)
 	)
-	(hierarchical_label "USB_5V"
-		(shape input)
-		(at 38.1 130.81 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "1f94eece-9d75-4e53-9935-045eb0b99af0")
-	)
-	(hierarchical_label "USB_3V3"
-		(shape output)
-		(at 95.25 130.81 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "b60adc7b-dd47-4d0a-8608-416e29a6e9a6")
-	)
-	(embedded_fonts no)
 )

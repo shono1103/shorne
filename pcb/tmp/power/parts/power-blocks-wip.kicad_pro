@@ -243,7 +243,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "WIP"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -671,7 +671,7 @@
   "sheets": [
     [
       "bdc7e25d-4266-47ea-b1ed-ab690edcd8ef",
-      "Root"
+      "power-blocks-wip"
     ],
     [
       "4203b1b4-bcaf-4cca-af08-139871613159",
@@ -700,6 +700,10 @@
     [
       "9403b396-d731-4192-82e8-eab125e70afc",
       "9 Candidates (isolated)"
+    ],
+    [
+      "60c5d98e-ec5f-4074-b802-f16353b79b41",
+      "7 MCU module"
     ]
   ],
   "text_variables": {},
