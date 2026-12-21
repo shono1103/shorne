@@ -7,7 +7,7 @@
 	(title_block
 		(title "Corne Left")
 		(date "2023-10-07")
-		(rev "1.0.0")
+		(rev "4.0.0")
 		(company "foostan")
 	)
 	(lib_symbols
