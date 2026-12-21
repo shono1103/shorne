@@ -15,8 +15,6 @@
 	)
 	(layers
 		(0 "F.Cu" signal)
-		(4 "In1.Cu" signal)
-		(6 "In2.Cu" signal)
 		(2 "B.Cu" signal)
 		(9 "F.Adhes" user "F.Adhesive")
 		(11 "B.Adhes" user "B.Adhesive")
@@ -54,30 +52,8 @@
 				(thickness 0.035)
 			)
 			(layer "dielectric 1"
-				(type "prepreg")
-				(thickness 0.1)
-				(material "FR4")
-				(epsilon_r 4.5)
-				(loss_tangent 0.02)
-			)
-			(layer "In1.Cu"
-				(type "copper")
-				(thickness 0.035)
-			)
-			(layer "dielectric 2"
 				(type "core")
-				(thickness 1.24)
-				(material "FR4")
-				(epsilon_r 4.5)
-				(loss_tangent 0.02)
-			)
-			(layer "In2.Cu"
-				(type "copper")
-				(thickness 0.035)
-			)
-			(layer "dielectric 3"
-				(type "prepreg")
-				(thickness 0.1)
+				(thickness 1.51)
 				(material "FR4")
 				(epsilon_r 4.5)
 				(loss_tangent 0.02)
@@ -4737,7 +4713,7 @@
 			(uuid "dfc3b723-38d8-4c97-9caa-a14c1027678a")
 		)
 		(zone
-			(layers "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
+			(layers "F.Cu" "B.Cu")
 			(uuid "d78c0354-2a1c-4d91-9e05-d1fb0ce0eb93")
 			(hatch full 0.508)
 			(connect_pads
@@ -4762,7 +4738,7 @@
 			)
 			(polygon
 				(pts
-					(xy 8.36 28.8) (xy 8.36 41.2) (xy 4.56 41.2) (xy 4.56 28.8)
+					(xy 8.36 25.8) (xy 8.36 38.2) (xy 4.56 38.2) (xy 4.56 25.8)
 				)
 			)
 		)
@@ -4792,7 +4768,7 @@
 			)
 			(polygon
 				(pts
-					(xy 9.56 34.3) (xy 9.56 32.7) (xy 8.36 32.7) (xy 8.36 34.3)
+					(xy 9.56 31.3) (xy 9.56 29.7) (xy 8.36 29.7) (xy 8.36 31.3)
 				)
 			)
 		)
@@ -5762,7 +5738,7 @@
 			(uuid "1d551caa-da30-4084-9c4f-349849b4ed95")
 		)
 		(zone
-			(layers "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
+			(layers "F.Cu" "B.Cu")
 			(uuid "5e802554-1786-4fbf-9979-ddb6a88ff905")
 			(hatch full 0.508)
 			(connect_pads
@@ -5787,7 +5763,7 @@
 			)
 			(polygon
 				(pts
-					(xy -8.36 41.6) (xy -8.36 29.2) (xy -4.56 29.2) (xy -4.56 41.6)
+					(xy -8.36 38.2) (xy -8.36 25.8) (xy -4.56 25.8) (xy -4.56 38.2)
 				)
 			)
 		)
@@ -5817,7 +5793,7 @@
 			)
 			(polygon
 				(pts
-					(xy -9.56 36.1) (xy -9.56 37.7) (xy -8.36 37.7) (xy -8.36 36.1)
+					(xy -9.56 32.7) (xy -9.56 34.3) (xy -8.36 34.3) (xy -8.36 32.7)
 				)
 			)
 		)
